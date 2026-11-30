@@ -3,28 +3,27 @@
   {
    "date": "2026-12-01",
    "from": "2026-11-30",
-   "headline": "희귀·난치질환 치료제 건강보험 적용 확대와 보건의료 정책 동향",
+   "headline": "정부가 희귀·난치질환 치료제 건강보험 적용을 확대하고 보건의료인 적정인력기준 입법을 추진함",
    "points": [
     {
      "section": "정책",
-     "title": "희귀·난치질환자 본인부담 인하",
-     "body": "12월 1일부터 136만 명의 희귀 중증난치질환자 건강보험 본인부담률이 10%에서 7%로 인하되고 중증당뇨병환자 당뇨관리기기 본인부담이 경감됨.",
-     "links": [
-      "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492711&tag=&nPage=1",
-      "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943148"
-     ]
-    },
-    {
-     "section": "정책",
      "title": "항암신약 등 건강보험 적용 확대",
-     "body": "12월 1일부터 국내 개발 항암신약 림카토주 등 희귀·난치질환 치료제에 건강보험이 적용됨.",
+     "body": "12월 1일부터 B세포 림프종 CAR-T 치료제 림카토주 등 희귀·난치질환 치료제에 건강보험이 적용됨.",
      "links": [
       "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492713&tag=&nPage=1"
      ]
     },
     {
      "section": "정책",
-     "title": "보건의료인 적정인력기준 입법",
+     "title": "희귀·중증난치질환자 본인부담률 인하",
+     "body": "희귀 및 중증난치질환자의 건강보험 본인부담률이 10%에서 7%로 인하되고 췌장장애 환자 의료비 지원이 확대됨.",
+     "links": [
+      "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943148"
+     ]
+    },
+    {
+     "section": "정책",
+     "title": "보건의료인 적정인력기준 입법 추진",
      "body": "보건의료인 적정인력기준 마련과 준수 의무를 담은 의료법 개정안이 소위를 통과함.",
      "links": [
       "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943084"
@@ -32,30 +31,25 @@
     },
     {
      "section": "정책",
-     "title": "정부 복지 및 시범사업 추진",
-     "body": "복지부가 힘이 되는 평생 친구상을 시상하고, 제1기 3차 급성기 정신질환 집중치료병원 지정 공고와 중증근육성희귀질환 전문요양병원 건강보험 시범사업 참여기관을 선정함.",
+     "title": "중증근육성희귀질환 시범사업 공고",
+     "body": "중증근육성희귀질환 전문요양병원 건강보험 시범사업 참여기관 선정 결과 및 지침이 공고됨.",
      "links": [
-      "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492704&tag=&nPage=1",
-      "https://www.mohw.go.kr/board.es?mid=a10501010100&bid=0003&act=view&list_no=1492727&tag=&nPage=1",
       "https://www.mohw.go.kr/board.es?mid=a10501010100&bid=0003&act=view&list_no=1492726&tag=&nPage=1"
      ]
     }
    ],
    "implications": [
-    "희귀·난치질환 치료제의 건강보험 적용 확대와 본인부담률 인하에 따른 원내 처방 및 환자 부담 변화 모니터링",
-    "보건의료인 적정인력기준 준수 의무화 법안 통과에 따른 원내 인력 관리 체계 사전 대비"
+    "CAR-T 치료제 등 희귀·난치질환 치료제의 건강보험 적용 확대에 따른 원내 처방 및 환자 관리 체계 점검",
+    "보건의료인 적정인력기준 준수 의무화 법안 통과에 대비한 원내 인력 배치 현황 검토"
    ],
-   "count": 7,
+   "count": 4,
    "picks": 0,
    "model": "gemini-flash-lite-latest",
-   "generatedAt": "2026-12-01 06:35",
-   "sig": "3:whahw",
+   "generatedAt": "2026-12-01 08:44",
+   "sig": "3:qqgv9y",
    "links": [
-    "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492704&tag=&nPage=1",
     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492713&tag=&nPage=1",
-    "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492711&tag=&nPage=1",
     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943084",
-    "https://www.mohw.go.kr/board.es?mid=a10501010100&bid=0003&act=view&list_no=1492727&tag=&nPage=1",
     "https://www.mohw.go.kr/board.es?mid=a10501010100&bid=0003&act=view&list_no=1492726&tag=&nPage=1",
     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943148"
    ]
