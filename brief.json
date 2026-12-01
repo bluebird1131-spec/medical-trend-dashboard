@@ -3,72 +3,46 @@
   {
    "date": "2026-12-02",
    "from": "2026-12-01",
-   "headline": "제주대병원의 건강보험 빅데이터 분석센터 구축 및 보훈 진료 개시, 정부의 정신건강 관리체계 및 의료AI 수가 추진",
+   "headline": "울산대병원 지역 연계 전공의 수련모델 구축과 의료AI 수가 구체화 동향",
    "points": [
     {
      "section": "병원",
-     "title": "제주대병원 건강보험 빅데이터 센터",
-     "body": "제주대학교병원이 도내 최초로 국민건강보험공단 빅데이터 분석센터를 구축하고 12월 1일부터 본격적인 운영을 시작함.",
+     "title": "지역 연계 전공의 수련모델 구축",
+     "body": "울산대병원이 다기관 협력수련 시범사업 성과보고회를 개최하고 지역 의료기관과 연계한 전공의 수련 모델을 구축함.",
      "links": [
-      "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172247"
-     ]
-    },
-    {
-     "section": "병원",
-     "title": "제주대병원 준보훈병원 진료 개시",
-     "body": "제주대학교병원이 준보훈병원 진료를 시작하여 2만 6000명의 보훈대상자에게 보훈병원 수준의 의료서비스와 비급여 감면 혜택을 제공함.",
-     "links": [
-      "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172240"
+      "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943188"
      ]
     },
     {
      "section": "정책",
-     "title": "정신건강 관리체계 및 이송단 강화",
-     "body": "보건복지부가 정신응급 대응 강화와 퇴원 후 지속치료를 위한 관리체계를 마련하고, 2027년 하반기 공공이송단 시범 운영 및 급성기 집중치료병상을 확대함.",
-     "links": [
-      "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492742&tag=&nPage=1",
-      "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045054"
-     ]
-    },
-    {
-     "section": "정책",
-     "title": "의료AI 시범 및 정식 수가 추진",
-     "body": "정부가 추진 중인 성과 기반의 새로운 의료 인공지능 보상 체계와 관련해 시범 수가 및 정식 수가가 내년 중반쯤 구체화될 예정임.",
+     "title": "의료AI 시범 및 정식 수가 구체화",
+     "body": "정부가 추진하는 성과 기반 의료 인공지능 보상 체계와 관련해 시범 수가 및 정식 수가가 내년 중반쯤 나올 예정임.",
      "links": [
       "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943162"
      ]
     },
     {
      "section": "정책",
-     "title": "중증장애인 방문재활 서비스 도입",
-     "body": "보건복지부가 거동이 불편한 지체·뇌병변 중증장애인을 대상으로 집에서 재활치료를 받는 방문재활 서비스를 장애인건강주치의 시범사업에 신규 도입함.",
+     "title": "정신건강 관리체계 강화방안 추진",
+     "body": "보건복지부가 정신응급 대응 강화와 퇴원 후 지속치료 및 회복지원을 골자로 하는 정신건강 관리체계 강화방안을 국무회의에 보고함.",
      "links": [
-      "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492739&tag=&nPage=1"
+      "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492742&tag=&nPage=1"
      ]
     }
    ],
    "implications": [
-    "국민건강보험공단 빅데이터 분석센터 유치 및 연계 활용 방안 검토",
-    "지역 보훈대상자 대상 의료서비스 확대 및 준보훈병원 모델 벤치마킹",
-    "내년 중반 구체화되는 의료AI 시범 수가 및 정식 수가 도입 대비 체계 점검"
+    "다기관 협력수련 시범사업 성과를 바탕으로 울산 지역 내 수련체계 고도화 검토",
+    "내년 중반 구체화되는 의료AI 시범 및 정식 수가 도입에 맞춘 원내 인공지능 솔루션 활용 전략 검토"
    ],
-   "count": 11,
-   "picks": 0,
+   "count": 3,
+   "picks": 2,
    "model": "gemini-flash-lite-latest",
-   "generatedAt": "2026-12-02 06:38",
-   "sig": "3:1499z7g",
+   "generatedAt": "2026-12-02 08:48",
+   "sig": "3:cl31ts",
    "links": [
-    "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492742&tag=&nPage=1",
-    "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492739&tag=&nPage=1",
-    "https://www.mohw.go.kr/board.es?mid=a10501010100&bid=0003&act=view&list_no=1492741&tag=&nPage=1",
-    "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172247",
-    "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172240",
-    "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943009",
     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943162",
-    "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045054",
-    "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045041",
-    "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172253",
-    "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943188"
+    "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943188",
+    "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492742&tag=&nPage=1"
    ]
   },
   {
