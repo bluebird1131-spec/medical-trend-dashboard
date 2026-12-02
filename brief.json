@@ -1956,86 +1956,98 @@
  "weekly": {
   "date": "2026-12-02",
   "from": "2026-11-26",
-  "headline": "이번 주 정부는 필수·지역의료 유지 및 취약계층 보장을 위한 수가·급여 전면 개편과 공공정책급여 도입을 본격화함.",
+  "headline": "내년 중반 의료AI 수가 구체화와 필수·지역의료 공공정책급여 도입 등 보건의료 수가 및 보상 체계 개편 추진",
   "points": [
    {
     "section": "정책",
-    "title": "필수진료 유지 공공정책급여 신설",
-    "body": "보건복지부가 환자가 적은 지역에서도 필수진료체계를 유지하도록 공공정책급여를 도입하고 지역 가산분 본인부담을 면제하는 시행령 개정안을 입법예고함.",
+    "title": "의료AI 수가 체계화 및 비대면진료 본수가 전환",
+    "body": "정부가 성과 기반의 새로운 의료 인공지능 보상 체계와 관련해 내년 중반 시범 수가 및 정식 수가를 마련할 예정임. 아울러 내년 1월부터 비대면진료에 정규 건강보험 수가를 적용하고 기존의 30% 일괄 가산은 폐지함.",
     "links": [
-     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492688&tag=&nPage=1",
-     "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044969",
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943062"
-    ]
-   },
-   {
-    "section": "정책",
-    "title": "7개 질병군 포괄수가 6년 만에 개정",
-    "body": "정부가 건강보험 7개 질병군 포괄수가를 전면 개정하여 적정 보상체계를 마련하고 환자 의료비 부담을 완화함.",
-    "links": [
-     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492696&tag=&nPage=1",
-     "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044980",
-     "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172205"
-    ]
-   },
-   {
-    "section": "정책",
-    "title": "비대면진료 본수가 전환 및 가산 폐지",
-    "body": "복지부가 건정심을 통해 내년 1월부터 비대면진료에 정규 건강보험 수가를 적용하고 시범사업의 30% 일괄 가산을 폐지하기로 함.",
-    "links": [
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943162",
      "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943092",
      "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044982"
     ]
    },
    {
     "section": "정책",
-    "title": "희귀난치질환·장애인 지원 및 수가 확대",
-    "body": "복지부가 중증장애인 방문재활 서비스 신규 도입, 희귀·중증난치질환자 본인부담률 인하, 항암신약 등 건보 적용을 확대함.",
+    "title": "필수진료 유지 공공정책급여 및 지역수가 도입",
+    "body": "복지부가 환자가 적은 지역에서도 필수진료체계를 유지할 수 있도록 성과 기반 진료비 차등 지급과 공공정책급여를 도입하는 개정안을 입법예고함. 또한 6년 만에 7개 질병군 포괄수가를 전면 개정하여 적정 보상체계를 마련함.",
     "links": [
-     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492742&tag=&nPage=1",
-     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492739&tag=&nPage=1",
+     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492688&tag=&nPage=1",
+     "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044969",
+     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492696&tag=&nPage=1",
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943062",
+     "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172205"
+    ]
+   },
+   {
+    "section": "정책",
+    "title": "희귀난치질환 보장성 강화 및 급여 기준 개편",
+    "body": "1월 1일부터 CAR-T 치료제 등 희귀난치질환 치료제의 건강보험 적용이 확대되고 본인부담률이 인하됨. 중증 당뇨병 관리기기 및 소모성 재료의 건보 요양비 급여 기준도 췌장장애와 췌도부전 중심으로 개편됨.",
+    "links": [
      "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492713&tag=&nPage=1",
      "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943148",
-     "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044901"
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943089"
     ]
    },
    {
-    "section": "병원",
-    "title": "제주대병원, 빅데이터 분석센터 구축",
-    "body": "제주대학교병원이 도내 최초로 국민건강보험공단 빅데이터 분석센터를 구축하고 본격적인 운영을 시작함.",
+    "section": "정책",
+    "title": "방문재활 및 정신건강 관리체계 등 복지부 과제",
+    "body": "복지부가 중증장애인을 위한 방문재활 서비스를 도입하고 방문물리 및 작업치료료 등 관련 건강보험 수가를 신설함. 또한 정신응급 대응 강화와 퇴원 후 지속치료를 골자로 하는 정신건강 관리체계 강화방안을 국무회의에 보고함.",
     "links": [
-     "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172247"
+     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492742&tag=&nPage=1",
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943181"
     ]
    },
    {
     "section": "병원",
-    "title": "울산대병원, 다기관 협력수련 모델 구축",
-    "body": "울산대병원이 지역 의료기관과 연계한 다기관 협력수련 시범사업 성과보고회를 개최하고 지역 연계 전공의 수련 모델을 구축함.",
+    "title": "울산대병원 지역 연계 전공의 수련모델 구축",
+    "body": "울산대병원이 지역 의료기관과 연계한 다기관 협력수련 시범사업 성과보고회를 개최하고 지역 연계 전공의 수련 모델을 구축함. 이를 통해 지역 수련 환경 개선을 도모함.",
     "links": [
      "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943188"
+    ]
+   },
+   {
+    "section": "병원",
+    "title": "울산대병원 인력 운영 개편 및 노사 갈등",
+    "body": "울산대병원이 간호·간병통합서비스 병동 축소 및 보조인력 운영 방식 변경을 추진하는 과정에서 노사 갈등이 발생함. 이에 전국전공의노동조합 등이 인력구조조정 중단을 촉구하는 성명을 발표함.",
+    "links": [
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943064",
+     "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044934"
     ]
    }
   ],
   "implications": [
-   "정부의 공공정책급여 도입과 지역 수가 가산 개편 방향에 맞춰 울산 지역 필수진료체계 유지 및 수가 보상 확보 전략을 검토함.",
-   "7개 질병군 포괄수가 전면 개정과 비대면진료 본수가 적용 등 새로운 수가 제도시행에 따른 원내 청구 및 진료 프로세스 정비를 준비함.",
-   "정신응급, 장애인 방문재활, 중증희귀질환 등 복지부의 신규 시범사업 및 지원 확대 정책과 연계한 원내 특성화 사업 참여를 검토함."
+   "내년 중반 구체화되는 의료AI 시범 수가 및 정식 수가 도입 일정에 맞추어 원내 의료AI 솔루션 활용 현황을 점검하고 수가 청구 체계 준비",
+   "정부가 추진하는 필수진료 유지 공공정책급여 및 지역수가 개편 방향에 발맞추어 원내 필수의료 및 지역 가산 적용 대상 진료과의 운영 전략 재정비",
+   "울산대병원이 구축한 다기관 협력수련 시범사업 성과를 바탕으로 지역 연계 전공의 수련 모델을 안정적으로 정착시키고 원내 인력 운영 갈등 관리 강화"
   ],
-  "count": 37,
-  "picks": 0,
+  "count": 30,
+  "picks": 2,
   "model": "gemini-flash-lite-latest",
-  "generatedAt": "2026-12-02 06:38",
-  "sig": "3:fv9e2l"
+  "generatedAt": "2026-12-02 10:01",
+  "sig": "3:ls57ry"
  },
  "monthly": {
   "date": "2026-12-02",
   "from": "2026-11-03",
-  "headline": "정부가 지역 및 필수의료 강화와 공공정책수가 도입 등 건보 보상체계 개편을 다각도로 추진 중이다.",
+  "headline": "정부는 환자 성과 기반 보상과 필수·지역의료 체계 강화에 정책 역량을 집중하고 있음",
   "points": [
    {
     "section": "정책",
-    "title": "필수의료 유지 공공정책수가 도입",
-    "body": "정부가 환자가 적은 지역에서도 필수진료체계를 유지할 수 있도록 공공정책급여를 도입하고 지역 가산분 본인부담을 면제하는 시행령 개정안을 입법예고함.",
+    "title": "의료AI 및 포괄수가 보상 체계 개편",
+    "body": "정부는 성과 기반의 새로운 의료 인공지능 시범 수가 및 정식 수가를 내년 중반에 구체화할 예정이며, 6년 만에 7개 질병군 포괄수가를 전면 개정함.",
+    "links": [
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943162",
+     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492696&tag=&nPage=1",
+     "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172205",
+     "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1171951"
+    ]
+   },
+   {
+    "section": "정책",
+    "title": "필수·지역의료 지원 및 공공정책급여 신설",
+    "body": "환자가 적은 지역에서도 필수진료체계를 유지하도록 성과 기반 차등 지급과 본인부담 면제를 담은 공공정책급여를 도입함.",
     "links": [
      "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492688&tag=&nPage=1",
      "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044969",
@@ -2044,75 +2056,64 @@
    },
    {
     "section": "정책",
-    "title": "희귀·중증질환자 건보 본인부담 인하",
-    "body": "정부가 희귀 및 중증난치질환자의 건강보험 본인부담률을 10%에서 7%로 인하하고 신속등재 시범사업을 통해 치료제 접근성을 확대함.",
+    "title": "취약계층 의료비 지원 및 급여 기준 확대",
+    "body": "희귀 및 중증난치질환자의 건강보험 본인부담률을 10%에서 7%로 인하하고, 중증 당뇨병 관리기기 및 소모성 재료의 건보 급여 기준을 개편함.",
     "links": [
      "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492713&tag=&nPage=1",
      "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943148",
-     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492645&tag=&nPage=1",
-     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492464&tag=&nPage=1",
-     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492435&tag=&nPage=1"
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943089",
+     "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172054"
     ]
    },
    {
     "section": "정책",
-    "title": "의료 AI 보상체계 개편 및 실증 연계",
-    "body": "정부가 의료 인공지능 보상 체계를 단순 도입 방식에서 환자 편익과 임상 성과 중심으로 개편하며 내년 중반 시범 및 정식 수가를 구체화할 예정임.",
-    "links": [
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943162",
-     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492577&tag=&nPage=1",
-     "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1171951",
-     "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1171929"
-    ]
-   },
-   {
-    "section": "정책",
-    "title": "검체검사 수가 인하 및 제도 개편",
-    "body": "건강보험심사평가원이 과보상된 검체검사 수가를 인하하는 위·수탁 제도 개편을 내년 1월부터 시행하여 검사료 분리 청구와 수탁기관 직접지급 절차를 도입함.",
-    "links": [
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942985",
-     "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1171904",
-     "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044237",
-     "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1171578"
-    ]
-   },
-   {
-    "section": "정책",
-    "title": "보건의료인 적정기준 제도화 추진",
-    "body": "국회에서 간호법에 이어 병원급 전 의료인력의 적정기준 마련과 준수 의무를 담은 의료법 개정안이 소위를 통과함.",
+    "title": "의료인력 적정기준 제도화 및 수련 체계 개편",
+    "body": "병원급 전 보건의료인력 적정기준 제도화와 전공의 정원 수도권·비수도권 5대 5 배정 방안을 추진함.",
     "links": [
      "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942528",
      "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943084",
-     "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044503"
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942878"
+    ]
+   },
+   {
+    "section": "정책",
+    "title": "비대면진료 정규 수가 적용 및 제도화",
+    "body": "내년 1월부터 비대면진료에 정규 건강보험 수가를 적용하고 시범사업의 30% 일괄 가산을 폐지하기로 함.",
+    "links": [
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943092",
+     "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044982",
+     "https://www.mohw.go.kr/board.es?mid=a10501010100&bid=0003&act=view&list_no=1492497&tag=&nPage=1"
     ]
    },
    {
     "section": "병원",
-    "title": "강북삼성병원 법인 전환 검토",
-    "body": "강북삼성병원이 연구 역량 강화를 위해 기존 의료법인 삼성의료재단에서 학교법인 성균관대 부속병원으로 전환하는 방안을 검토함.",
+    "title": "첨단 의료장비 및 특화센터 도입",
+    "body": "전북대병원이 지역 최초로 방사성의약품 치료제 플루빅토를 도입하고, 원주세브란스기독병원이 로봇 기관지내시경을 도입함.",
     "links": [
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942380"
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943117",
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942967"
     ]
    },
    {
     "section": "병원",
-    "title": "제주대병원 준보훈병원 진료 개시",
-    "body": "제주대학교병원이 도내 최초 건보공단 빅데이터 분석센터를 구축하고 준보훈병원 진료를 시작하여 보훈대상자에게 비급여 감면 혜택을 제공함.",
+    "title": "정보보호 및 AI 기반 진료 프로세스 혁신",
+    "body": "의료기관 평가인증에 정보보호 지표 반영이 검토되는 가운데, 주요 병원들이 AI 및 스마트 진료 관리 시스템 도입을 확대함.",
     "links": [
-     "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172247",
-     "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172240"
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942624",
+     "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044422",
+     "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044342"
     ]
    }
   ],
   "implications": [
-   "정부의 공공정책수가 도입과 필수의료 지원 기조에 발맞추어 원내 중증·응급 진료 체계의 실적과 성과 지표를 선제적으로 정비해야 함.",
-   "의료 AI 보상체계 개편과 디지털헬스케어 실증 연계 흐름에 대응하여 원내 AI 기반 임상 연구 및 솔루션 도입 확대를 검토해야 함.",
-   "병원급 전 보건의료인력 적정기준 제도화 움직임에 따라 인력 운영 계획과 수련 모델을 점검해야 함."
+   "정부의 성과 기반 의료AI 수가 체계 개편 및 디지털헬스 실증 사업에 발맞추어 원내 AI 기반 임상 성과 창출 시스템을 선제적으로 준비해야 함.",
+   "필수·지역의료 강화 및 공공정책급여 도입 기조에 연계하여 중증·응급 중심의 진료 역량을 높이고 정부 지원 사업에 적극적으로 대응해야 함.",
+   "의료기관 평가인증 내 정보보호 지표 반영 검토에 따라 원내 사이버 보안 체계와 정보보호 인프라를 강화해야 함."
   ],
-  "count": 159,
-  "picks": 11,
+  "count": 152,
+  "picks": 13,
   "model": "gemini-flash-lite-latest",
-  "generatedAt": "2026-12-02 06:39",
-  "sig": "3:1nerlt6"
+  "generatedAt": "2026-12-02 10:01",
+  "sig": "3:1tty0zp"
  }
 }
