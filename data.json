@@ -22036,6 +22036,48 @@
    "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045091",
    "자료수집",
    ""
+  ],
+  [
+   "2026-12-03",
+   "데일리메디",
+   "한양대병원, 5세대 로봇수술 ‘다빈치 5’ 도입",
+   "필요",
+   "로봇수술/첨단장비",
+   "[필요-로봇수술도입] 한양대학교병원이 5세대 로봇수술 시스템 다빈치 5를 도입하고 비뇨의학과 부분 신절제술 첫 수술을 성공적으로 마침.",
+   "한양대학교병원",
+   "서울",
+   "2026-12-02",
+   "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943224",
+   "자료수집",
+   ""
+  ],
+  [
+   "2026-12-03",
+   "데일리메디",
+   "﻿필수의료 살린다더니 수련수당 ‘40% 삭감’",
+   "필요",
+   "국가정책/수가제도",
+   "[필요-수련수당삭감] 복지부가 예산 부족을 이유로 12월 필수의료 분야 전공의와 전임의 수련수당을 월 100만원에서 60만원으로 삭감함.",
+   "보건복지부",
+   "전국",
+   "2026-12-02",
+   "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943235",
+   "자료수집",
+   ""
+  ],
+  [
+   "2026-12-03",
+   "데일리메디",
+   "의약품 허가심사도 AI 도입…2028년 전 분야 확대",
+   "필요",
+   "AI·디지털헬스",
+   "[필요-의약품AI심사] 식약처가 2028년까지 의약품 허가심사 지원 AI 시스템 심비를 도입해 업무 전 분야로 확대할 예정임.",
+   "식품의약품안전처",
+   "전국",
+   "2026-12-02",
+   "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943232",
+   "자료수집",
+   ""
   ]
  ],
  "thumbs": {
@@ -22914,7 +22956,10 @@
   "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943188": "https://dailymedi.com/data/news_file/sns/thumb-990878898_ftHEmZuv_742fbfdad2ab9845206641b6f12b144977427713_800x400.jpg",
   "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943181": "https://dailymedi.com/data/news_cont/2612/d20261201_3076535723_BXbiV2QP_96445709ad1706674fe8771045ef0f722105f49e.jpg",
   "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943214": "https://dailymedi.com/data/news_file/sns/thumb-990878898_tGPJZXHy_5674baa1c583fd2208df9c9d99d685f0f2ad9b59_800x400.jpg",
-  "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045091": "https://cdn.docdocdoc.co.kr/news/thumbnail/202612/3045091_3049129_2822_v150.jpg"
+  "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045091": "https://cdn.docdocdoc.co.kr/news/thumbnail/202612/3045091_3049129_2822_v150.jpg",
+  "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943224": "https://dailymedi.com/data/news_file/sns/thumb-2077716630_g1XNnv2o_c4f8ee9c2cafb2f794ac3ad006a157044d62270f_800x400.jpg",
+  "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943235": "https://dailymedi.com/data/news_cont/2612/d20261202_2105556925_HlpA6Knm_e50ee5e28438590b66a3a4c5be27bc86f75604ca.jpg",
+  "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943232": "https://dailymedi.com/data/news_file/sns/thumb-2077716630_05XoBWsL_64ade1445da6a733641b1b71ac2e9834edcb6fdd_800x400.jpg"
  },
- "fetchedAt": "2026-12-02 13:32"
+ "fetchedAt": "2026-12-03 06:37"
 }
