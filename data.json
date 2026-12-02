@@ -22008,6 +22008,34 @@
    "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943181",
    "자료수집",
    ""
+  ],
+  [
+   "2026-12-02",
+   "데일리메디",
+   "디지털헬스케어법, 보건복지委 소위 통과…입법 속도",
+   "필요",
+   "국가정책/수가제도",
+   "[필요-디지털헬스케어법] 국회 보건복지위원회 법안심사제1소위원회가 보건의료정보 연구활용을 위한 디지털헬스케어법 제정안을 수정의결함.",
+   "보건복지위원회",
+   "전국",
+   "2026-12-02",
+   "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943214",
+   "자료수집",
+   ""
+  ],
+  [
+   "2026-12-02",
+   "청년의사",
+   "공공의료기관 폐업 '브레이크'…50일 전 복지부와 협의해야",
+   "필요",
+   "국가정책/수가제도",
+   "[필요-의료법시행령개정] 국가나 지자체 개설 의료기관 휴폐업 시 최소 50일 전 복지부와 협의하도록 하는 의료법 시행령 개정안이 입법예고됨.",
+   "보건복지부",
+   "전국",
+   "2026-12-02",
+   "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045091",
+   "자료수집",
+   ""
   ]
  ],
  "thumbs": {
@@ -22884,7 +22912,9 @@
   "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943162": "https://dailymedi.com/data/news_file/sns/thumb-3555410158_gVRuZbLq_02a7bec5a74d5614b920ce7d5dd174aa3adfa37d_800x400.jpg",
   "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943152": "https://dailymedi.com/data/news_cont/2611/thumb-d20261130_3422264429_H6yat3gU_1edb981a9f66cb94c2479aa32c4ad1957ddbadcb_800x484.png",
   "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943188": "https://dailymedi.com/data/news_file/sns/thumb-990878898_ftHEmZuv_742fbfdad2ab9845206641b6f12b144977427713_800x400.jpg",
-  "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943181": "https://dailymedi.com/data/news_cont/2612/d20261201_3076535723_BXbiV2QP_96445709ad1706674fe8771045ef0f722105f49e.jpg"
+  "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943181": "https://dailymedi.com/data/news_cont/2612/d20261201_3076535723_BXbiV2QP_96445709ad1706674fe8771045ef0f722105f49e.jpg",
+  "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943214": "https://dailymedi.com/data/news_file/sns/thumb-990878898_tGPJZXHy_5674baa1c583fd2208df9c9d99d685f0f2ad9b59_800x400.jpg",
+  "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045091": "https://cdn.docdocdoc.co.kr/news/thumbnail/202612/3045091_3049129_2822_v150.jpg"
  },
- "fetchedAt": "2026-12-02 08:49"
+ "fetchedAt": "2026-12-02 13:32"
 }
