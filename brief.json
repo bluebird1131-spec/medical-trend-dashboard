@@ -3,35 +3,27 @@
   {
    "date": "2026-12-03",
    "from": "2026-12-02",
-   "headline": "울산대병원 지역 연계 수련모델 구축과 의료AI 시범 수가 가시화 및 첨단 로봇수술 도입 동향",
+   "headline": "울산대병원 지역 연계 전공의 수련모델 구축 및 내년 의료AI 수가 구체화 추진",
    "points": [
     {
      "section": "병원",
-     "title": "울산대병원 지역 연계 수련모델 구축",
-     "body": "울산대학교병원이 2026년 다기관 협력수련 시범사업 성과보고회를 개최하고 지역 연계 전공의 수련 모델을 구축함.",
+     "title": "지역 연계 전공의 수련모델 구축",
+     "body": "울산대병원이 지역 의료기관과 연계한 2026년 다기관 협력수련 시범사업 성과보고회를 개최하고 지역 연계 전공의 수련 모델을 구축함.",
      "links": [
       "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943188"
      ]
     },
     {
-     "section": "병원",
-     "title": "한양대병원 5세대 로봇수술 도입",
-     "body": "한양대학교병원이 5세대 로봇수술 시스템 다빈치 5를 도입하고 비뇨의학과 수술을 성공적으로 마침.",
-     "links": [
-      "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943224"
-     ]
-    },
-    {
      "section": "정책",
-     "title": "의료AI 시범 및 정식 수가 구체화",
-     "body": "정부가 추진 중인 새로운 의료 인공지능 보상 체계와 관련해 내년 중반 시범 및 정식 수가가 나올 예정임.",
+     "title": "내년 중반 의료AI 수가 구체화",
+     "body": "정부가 추진 중인 성과 기반의 새로운 의료 인공지능 보상 체계와 관련해 시범 수가 및 정식 수가가 내년 중반쯤 나올 예정임.",
      "links": [
       "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943162"
      ]
     },
     {
      "section": "정책",
-     "title": "디지털헬스케어법 입법 속도",
+     "title": "디지털헬스케어법 소위 통과",
      "body": "국회 보건복지위원회 법안심사제1소위원회가 보건의료정보 연구활용을 위한 디지털헬스케어법 제정안을 수정의결함.",
      "links": [
       "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943214"
@@ -39,29 +31,26 @@
     },
     {
      "section": "정책",
-     "title": "의약품 허가심사 AI 도입",
-     "body": "식품의약품안전처가 2028년까지 의약품 허가심사 지원 AI 시스템을 도입해 업무 전 분야로 확대할 예정임.",
+     "title": "필수의료 전공의 수련수당 삭감",
+     "body": "보건복지부가 예산 부족을 이유로 12월 필수의료 분야 전공의와 전임의 수련수당을 월 100만원에서 60만원으로 삭감함.",
      "links": [
-      "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943232"
+      "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943235"
      ]
     }
    ],
    "implications": [
-    "울산대학교병원의 다기관 협력수련 시범사업 성과를 바탕으로 한 지역 연계 전공의 수련 모델 고도화 추진",
-    "내년 중반 구체화되는 의료AI 시범 수가 및 정식 수가 도입 방향에 선제적 대응 검토",
-    "타기관의 최신 첨단 장비(다빈치 5 등) 도입 추이에 따른 원내 수술실 장비 경쟁력 점검"
+    "다기관 협력수련 시범사업 성과를 바탕으로 한 지역 연계 전공의 수련 모델 지속 발전 검토",
+    "내년 중반 구체화되는 의료AI 시범 및 정식 수가 도입에 대비한 원내 AI 기반 서비스 연계 검토"
    ],
-   "count": 7,
+   "count": 5,
    "picks": 2,
    "model": "gemini-flash-lite-latest",
-   "generatedAt": "2026-12-03 06:45",
-   "sig": "3:pq0rdf",
+   "generatedAt": "2026-12-03 09:08",
+   "sig": "3:1y5ij9i",
    "links": [
     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943162",
     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943188",
     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943214",
-    "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045091",
-    "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943224",
     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943235",
     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943232"
    ]
