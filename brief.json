@@ -3,52 +3,47 @@
   {
    "date": "2026-12-04",
    "from": "2026-12-03",
-   "headline": "서울아산병원 후복막 접근 부신절제술 2000례 달성 및 2028년 의료질평가 개편 추진",
+   "headline": "상급종합병원 중증 진료 중심 의료질평가 개편 및 2027년 복지부 예산 확정",
    "points": [
     {
      "section": "병원",
-     "title": "서울아산병원, 부신절제술 2000례 달성",
-     "body": "서울아산병원이 아시아 최단 기록으로 후복막 접근 최소침습 부신절제술 2000례를 달성함.",
+     "title": "서울아산병원, 최소침습 부신절제술 2000례 달성",
+     "body": "서울아산병원이 아시아 최초이자 최단 기록으로 후복막 접근 부신절제술 2000례를 달성함.",
      "links": [
       "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943260"
      ]
     },
     {
      "section": "정책",
-     "title": "2028년도 의료질평가 전면 개편 추진",
-     "body": "보건복지부가 2028년도부터 상급종합병원과 종합병원의 평가 지표를 분리하여 중증 진료와 지역 거점 역할을 강화할 예정임.",
+     "title": "2028년 의료질평가 전면 개편",
+     "body": "보건복지부가 2028년도 의료질평가부터 상급종합병원과 종합병원의 평가 지표를 분리하여 상급종합병원은 중증 진료 역할에 집중하도록 개편함.",
      "links": [
       "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492780&tag=&nPage=1"
      ]
     },
     {
      "section": "정책",
-     "title": "필수의료 수사 가이드라인 연말 도출",
-     "body": "정부가 응급실 등 필수의료 분야 의료사고와 관련해 연말까지 수사 가이드라인을 마련하여 현장에 안내할 계획임.",
-     "links": [
-      "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943259",
-      "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045111"
-     ]
-    },
-    {
-     "section": "정책",
-     "title": "복지부 내년 예산 153조 3,397억 원 확정",
-     "body": "2027년도 보건복지부 예산이 확정되었으며 보건 분야 예산은 20조 6,105억 원 규모로 편성됨.",
+     "title": "2027년 복지부 예산 및 필수의료 대책 추진",
+     "body": "보건복지부의 2027년 예산이 153조 3,397억 원으로 확정되었으며 필수의료 수사 가이드라인 연내 마련과 전공의 수련수당 지원 검토가 진행 중임.",
      "links": [
       "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492776&tag=&nPage=1",
-      "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045124"
+      "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943259",
+      "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045124",
+      "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045111",
+      "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045110",
+      "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943268"
      ]
     }
    ],
    "implications": [
-    "2028년 의료질평가 개편에 대비하여 상급종합병원으로서 중증 진료 역량 집중 및 지표 관리 체계 정비 필요",
-    "필수의료 수사 가이드라인 제정 동향에 발맞추어 원내 응급실 및 필수의료 분야 안전망과 대응 절차 점검 검토"
+    "2028년 의료질평가 개편에 대비하여 상급종합병원으로서 중증 진료 중심의 실적 관리와 지표 대응 전략 수립 필요",
+    "정부의 필수의료 수사 가이드라인 제정과 전공의 수련환경 관련 예산 반영 동향을 모니터링하여 원내 수련 체계 정비에 참고"
    ],
-   "count": 11,
+   "count": 13,
    "picks": 0,
    "model": "gemini-flash-lite-latest",
-   "generatedAt": "2026-12-04 00:06",
-   "sig": "3:1oovsh6",
+   "generatedAt": "2026-12-04 06:34",
+   "sig": "3:1obw5to",
    "links": [
     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492780&tag=&nPage=1",
     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492776&tag=&nPage=1",
@@ -60,7 +55,9 @@
     "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045124",
     "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045112",
     "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045111",
-    "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045110"
+    "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045110",
+    "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943268",
+    "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045141"
    ]
   },
   {
@@ -1975,54 +1972,61 @@
  "weekly": {
   "date": "2026-12-04",
   "from": "2026-11-28",
-  "headline": "복지부, 의료질평가 전면 개편과 내년 의료AI 시범 수가 구체화 등 보건의료 정책 추진",
+  "headline": "의료AI 수가 구체화와 복지부 예산 확정 등 보건의료 정책 및 수가 개편 동향",
   "points": [
    {
     "section": "정책",
-    "title": "의료AI 시범·정식 수가 구체화",
-    "body": "정부가 추진 중인 성과 기반의 새로운 의료 인공지능 보상 체계와 관련해 시범 수가 및 정식 수가가 내년 중반쯤 나올 예정임.",
+    "title": "의료AI 및 수련수당 정책",
+    "body": "정부는 내년 중반 성과 기반 의료AI 시범 수가 및 정식 수가를 구체화할 예정이며, 전공의 수련수당 부족분에 대해 추가 재원 투입을 검토함.",
     "links": [
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943162"
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943162",
+     "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045110",
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943235"
     ]
    },
    {
     "section": "정책",
-    "title": "의료질평가 개편 및 예산 확정",
-    "body": "복지부가 2028년도 의료질평가부터 상급종합병원과 종합병원의 평가 지표를 분리하여 각각 중증 진료와 지역 거점 역할에 집중하도록 개편하며, 2027년도 복지부 예산은 153조 3,397억 원으로 확정됨.",
+    "title": "의료질평가 및 복지부 예산",
+    "body": "복지부는 2028년도 의료질평가 지표를 상급종합병원 중증 진료와 종합병원 지역 거점으로 완전히 분리 개편하고, 2027년도 총예산을 153조 3,397억 원으로 확정함.",
     "links": [
      "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492780&tag=&nPage=1",
-     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492776&tag=&nPage=1"
+     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492776&tag=&nPage=1",
+     "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045124",
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943268"
     ]
    },
    {
     "section": "정책",
-    "title": "필수의료 수사 가이드라인 마련",
-    "body": "정부가 응급실을 포함한 필수의료 분야 의료사고 수사 가이드라인을 연말까지 최종 도출해 의료현장에 안내할 계획임.",
+    "title": "필수의료 및 건보 보장 확대",
+    "body": "정부는 응급실 등 필수의료 분야 의료사고 수사 가이드라인을 연말까지 마련하고, 림카토주 등 희귀난치질환 치료제의 건강보험 적용을 확대함.",
     "links": [
      "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943259",
-     "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045111"
+     "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045111",
+     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492713&tag=&nPage=1",
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943148"
     ]
    },
    {
     "section": "정책",
-    "title": "전공의 수련수당 및 건강보험 확대",
-    "body": "복지부가 필수의료 전공의 등 12월분 수련수당 부족분에 대한 추가 재원 지급을 검토하며, CAR-T 치료제 등 희귀·난치질환 치료제에 건강보험 적용을 확대함.",
+    "title": "디지털헬스 및 심사 제도",
+    "body": "국회 보건복지위 소위가 디지털헬스케어법 제정안을 통과시켰으며, 식약처는 의약품 허가심사를 지원하는 AI 심사보조시스템 심비를 정식 운영함.",
     "links": [
-     "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045110",
-     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492713&tag=&nPage=1"
+     "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045112",
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943214",
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943232"
     ]
    },
    {
     "section": "병원",
-    "title": "울산대병원, 지역 연계 수련모델 구축",
-    "body": "울산대병원이 지역 의료기관과 연계한 다기관 협력수련 시범사업 성과보고회를 개최하고 지역 연계 전공의 수련 모델을 구축함.",
+    "title": "울산대병원 수련모델 구축",
+    "body": "울산대학교병원이 지역 의료기관과 연계한 다기관 협력수련 시범사업 성과보고회를 개최하고 지역 연계 전공의 수련 모델을 구축함.",
     "links": [
      "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943188"
     ]
    },
    {
     "section": "병원",
-    "title": "타지역 상급종합병원 첨단 치료 도입",
+    "title": "타 병원 첨단 치료 도입",
     "body": "전북대병원이 지역 최초로 진행성 전립선암 환자를 위한 표적 방사성의약품 치료제 플루빅토를 도입함.",
     "links": [
      "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943117"
@@ -2030,72 +2034,77 @@
    }
   ],
   "implications": [
-   "상급종합병원 중증 진료 역할 강화를 골자로 하는 2028년 의료질평가 개편에 대비하여 중증 환자 진료 중심의 운영 체계를 정비함",
-   "내년 중반 구체화되는 의료AI 시범·정식 수가 제도를 모니터링하고 향후 원내 AI 기반 의료서비스 도입 시 보상 체계 연계를 검토함",
-   "울산대병원이 구축한 지역 연계 전공의 수련 모델의 성과를 바탕으로 향후 수련 지원 정책 변화에 선제적으로 대응함"
+   "상급종합병원 중증 진료 중심의 의료질평가 개편 방향에 맞춰 원내 중증 환자 진료 체계를 정비함",
+   "내년 중반 구체화되는 의료AI 시범 수가 및 정식 수가 제도에 대비하여 원내 의료AI 솔루션 도입 및 성과 지표 관리를 준비함",
+   "다기관 협력수련 시범사업 성과를 바탕으로 지역 연계 전공의 수련 모델 운영을 고도화함"
   ],
-  "count": 26,
+  "count": 28,
   "picks": 2,
   "model": "gemini-flash-lite-latest",
-  "generatedAt": "2026-12-04 00:08",
-  "sig": "3:araehd"
+  "generatedAt": "2026-12-04 06:35",
+  "sig": "3:14c2cir"
  },
  "monthly": {
   "date": "2026-12-04",
   "from": "2026-11-05",
-  "headline": "정부는 상급종합병원의 중증 진료 중심 구조전환과 의료 AI·성과 기반 보상 체계를 본격화함.",
+  "headline": "2026년 하반기 보건의료 정책은 중증 진료 중심의 의료질평가 전면 개편과 성과 기반 수가 체계 혁신에 집중됨.",
   "points": [
    {
     "section": "정책",
-    "title": "상급종합병원 구조전환 및 의료질평가 개편",
-    "body": "복지부가 2028년도 의료질평가 지표를 상급종합병원과 종합병원으로 완전히 분리해 각각 중증 진료와 지역 거점 역할에 집중하도록 개편함.",
-    "links": [
-     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492780&tag=&nPage=1"
-    ]
-   },
-   {
-    "section": "정책",
-    "title": "의료 AI 시범·정식 수가 추진",
-    "body": "정부가 성과 기반의 새로운 의료 인공지능 보상 체계와 관련해 내년 중반 시범 수가 및 정식 수가를 마련할 예정임.",
+    "title": "의료질평가 및 수가 체계 전면 개편",
+    "body": "복지부가 2028년도 의료질평가 지표를 상급종합병원과 종합병원으로 분리하여 중증 진료와 지역 거점 역할을 강화하며, 내년 중반 의료AI 시범·정식 수가 구체화와 함께 진료행위량 중심에서 환자 성과 중심의 보상 체계로 전환을 추진함.",
     "links": [
      "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943162",
-     "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1171951",
-     "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1171929"
+     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492780&tag=&nPage=1",
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942985",
+     "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1171951"
     ]
    },
    {
     "section": "정책",
-    "title": "필수의료 지원 및 공공정책수가 신설",
-    "body": "환자가 적은 지역에서도 필수진료체계를 유지하도록 공공정책급여 도입과 본인부담 면제, 지역 가산분 적용을 추진함.",
+    "title": "필수·지역의료 지원 및 공공정책급여 도입",
+    "body": "환자가 적은 지역에서도 필수진료체계를 유지하도록 '공공정책급여'를 신설하고 본인부담을 면제하는 시행령 개정을 추진하는 한편, 희귀·중증난치질환자의 건강보험 본인부담률을 7%로 인하하고 신속등재 제도를 확대함.",
     "links": [
+     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492713&tag=&nPage=1",
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943148",
      "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492688&tag=&nPage=1",
-     "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044969"
+     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492645&tag=&nPage=1"
     ]
    },
    {
     "section": "정책",
-    "title": "전공의 수련 및 적정인력 기준 강화",
-    "body": "병원급 전 보건의료인력의 적정기준 제도화가 추진되는 한편, 수도권과 비수도권 전공의 정원 5대5 배정 방안이 논의됨.",
+    "title": "비대면진료 제도화 및 본수가 적용",
+    "body": "복지부가 12월 비대면진료 제도화에 따른 고시 제정을 추진하고, 내년 1월부터 비대면진료에 정규 건강보험 수가를 적용하면서 시범사업의 30% 일괄 가산을 폐지함.",
     "links": [
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943092",
+     "https://www.mohw.go.kr/board.es?mid=a10501010100&bid=0003&act=view&list_no=1492497&tag=&nPage=1",
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942382"
+    ]
+   },
+   {
+    "section": "정책",
+    "title": "보건의료인력 적정기준 및 관리 강화",
+    "body": "병원급 전 보건의료인력의 적정기준 제도화 법안이 추진되고, 한국보건의료인국가시험원이 AI 스마트안경 등 첨단기기 부정행위 방지를 위한 국가시험 감독 방식을 강화함.",
+    "links": [
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942695",
      "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942528",
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942878",
      "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044503"
     ]
    },
    {
     "section": "정책",
-    "title": "희귀·난치질환 건강보험 보장성 확대",
-    "body": "희귀 및 중증난치질환자의 건강보험 본인부담률이 10%에서 7%로 인하되고 신속등재 시범사업 대상 약제가 선정됨.",
+    "title": "보건의료 데이터 활용 및 정보보호 강화",
+    "body": "보건의료데이터 활용 시 위험도에 따른 심의 차등화 가이드라인이 발표되었으며, 정부는 의료기관 평가·인증 항목에 정보보호 지표 반영을 검토하고 민관 협의체를 구성함.",
     "links": [
-     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492713&tag=&nPage=1",
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943148",
-     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492464&tag=&nPage=1"
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942624",
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943017",
+     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492526&tag=&nPage=1"
     ]
    },
    {
     "section": "병원",
-    "title": "첨단 로봇 수술 및 신의료기술 도입",
-    "body": "전북대병원이 지역 최초로 방사성 의약품 치료제를 도입하는 등 주요 병원들이 첨단 장비와 치료법을 확대함.",
+    "title": "첨단 디지털헬스케어 및 로봇수술 도입",
+    "body": "원주세브란스기독병원이 강원도 최초로 로봇 기관지내시경을 도입하는 등 주요 병원들이 첨단 진단 및 치료 장비 확충을 가속화함.",
     "links": [
      "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943117",
      "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942967"
@@ -2103,23 +2112,24 @@
    },
    {
     "section": "병원",
-    "title": "특성화 센터 개소 및 진료 인프라 확충",
-    "body": "이대목동병원이 국내 최초로 PTSD 전문 통합치료센터를 개소하는 등 전문 진료 역량을 강화함.",
+    "title": "특성화 센터 개소 및 연구 역량 강화",
+    "body": "이대목동병원이 국내 첫 PTSD 전문 통합치료센터를 개소하고, 강북삼성병원이 연구 역량 강화를 위해 부속병원 전환을 검토하는 등 특성화와 연구 중심 체계로 개편을 추진함.",
     "links": [
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942344",
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942380",
      "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172144"
     ]
    }
   ],
   "implications": [
-   "상급종합병원 구조전환에 발맞추어 경증 환자 비중을 낮추고 중증·희귀질환 중심의 진료 포트폴리오를 재편해야 함.",
-   "정부의 의료 AI 수가 신설 및 디지털헬스케어 제도화 흐름에 대응하여 원내 AI 기반 임상 실증 및 연구 역량을 강화해야 함.",
-   "지역·필수의료 공공정책수가와 연계된 수가 보상 기회를 적극 활용하고, 전공의 수련 환경 및 지역 연계 수련 모델을 정비해야 함."
+   "상급종합병원과 종합병원의 역할이 분리되는 의료질평가 개편에 대응하여 중증·희귀질환 진료 역량을 더욱 고도화해야 함.",
+   "정부의 성과 기반 수가 체계 및 의료AI 보상 도입 기조에 맞춰 원내 AI 진료·연구 실증 체계를 선제적으로 준비해야 함.",
+   "병원급 보건의료인력 적정기준 제도화 움직임에 발맞추어 원내 인력 운영 효율화 및 수련 환경 개선 대책을 마련해야 함.",
+   "의료기관 평가 인증 시 정보보호 지표 반영 검토에 따라 원내 사이버 보안 및 정보보호 체계를 점검해야 함."
   ],
-  "count": 121,
+  "count": 123,
   "picks": 12,
   "model": "gemini-flash-lite-latest",
-  "generatedAt": "2026-12-04 00:10",
-  "sig": "3:cpm5vt"
+  "generatedAt": "2026-12-04 06:35",
+  "sig": "3:1pe8ku5"
  }
 }
