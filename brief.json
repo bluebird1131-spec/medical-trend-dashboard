@@ -1974,14 +1974,24 @@
   "sig": "3:tkrlk0"
  },
  "monthly": {
-  "date": "2026-12-04",
-  "from": "2026-11-05",
-  "headline": "상급종합병원 중증·필수의료 중심 구조전환과 성과 기반 보상 체계 본격 가동",
+  "date": "2026-12-05",
+  "from": "2026-11-06",
+  "headline": "정부가 의료AI 및 필수진료 보상체계를 개편하고 상급종합병원 중심의 구조 전환과 지역완결형 의료 체계 강화를 추진함",
   "points": [
    {
     "section": "정책",
-    "title": "상급종합병원 및 의료질평가 개편",
-    "body": "복지부가 상급종합병원의 중증 진료와 종합병원의 지역 거점 역할 강화를 위해 2028년도 의료질평가 체계를 전면 개편함.",
+    "title": "의료AI 및 포괄수가 보상 개편",
+    "body": "정부가 성과 기반의 의료 인공지능 시범 및 정식 수가 구체화를 추진하고, 6년 만에 7개 질병군 포괄수가를 전면 개정함.",
+    "links": [
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943162",
+     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492696&tag=&nPage=1",
+     "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172205"
+    ]
+   },
+   {
+    "section": "정책",
+    "title": "의료질평가 및 전달체계 개편",
+    "body": "2028년 의료질평가 지표를 상급종합병원과 종합병원으로 전면 분리하여 상급종합병원의 중증 진료 역량을 강화함.",
     "links": [
      "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492780&tag=&nPage=1",
      "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943273"
@@ -1989,67 +1999,60 @@
    },
    {
     "section": "정책",
-    "title": "의료 AI 수가 및 디지털헬스 제도화",
-    "body": "정부가 성과 기반의 의료 인공지능 시범 및 정식 수가를 내년 중반에 구체화하고, 디지털헬스케어법 제정을 추진함.",
-    "links": [
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943162",
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943214"
-    ]
-   },
-   {
-    "section": "정책",
-    "title": "필수·공공의료 수가 및 재정 지원",
-    "body": "필수진료체계 유지를 위한 공공정책급여 도입과 함께 7개 질병군 포괄수가가 6년 만에 전면 개정됨.",
+    "title": "필수·공공의료 및 지역수가 도입",
+    "body": "환자가 적은 지역에서도 필수진료체계 유지를 위해 공공정책급여를 신설하고 지역 가산분 본인부담 면제를 추진함.",
     "links": [
      "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492688&tag=&nPage=1",
-     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492696&tag=&nPage=1"
-    ]
-   },
-   {
-    "section": "정책",
-    "title": "지역완결형 공공보건의료체계 확립",
-    "body": "제3차 공공보건의료 기본계획을 통해 국립대병원을 지역 중증·필수의료 거점으로 육성하고 지역별 책임 네트워크 구축을 추진함.",
-    "links": [
-     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492452&tag=&nPage=1",
-     "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1171647"
+     "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044969"
     ]
    },
    {
     "section": "정책",
     "title": "전공의 수련 및 인력 기준 강화",
-    "body": "수도권과 비수도권의 전공의 정원 배정 방식 추진과 함께 병원급 전 보건의료인력 적정기준 제도화가 논의됨.",
+    "body": "전국 전공의 정원 5대 5 배분 추진과 함께 병원급 전 보건의료인력 적정기준 제도화 법안이 추진됨.",
     "links": [
      "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942528",
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943084",
      "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942878"
     ]
    },
    {
-    "section": "병원",
-    "title": "지역 연계 전공의 수련모델 구축",
-    "body": "울산대병원이 지역 의료기관과 연계한 다기관 협력수련 시범사업 성과보고회를 개최하며 수련 모델을 구축함.",
+    "section": "정책",
+    "title": "디지털헬스케어 및 정보보호",
+    "body": "디지털헬스케어법 제정안이 소위를 통과하고, 의료기관 평가·인증 항목에 정보보호 지표 반영이 검토됨.",
     "links": [
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943188"
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942624",
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943214"
     ]
    },
    {
     "section": "병원",
-    "title": "첨단 치료제 도입 및 특성화 확대",
-    "body": "전북대병원이 지역 최초로 전립선암 표적 방사성의약품 치료제를 도입하고, 부산대병원이 글로벌 허브 메디컬센터 건립을 추진함.",
+    "title": "첨단 의료기술 및 센터 도입",
+    "body": "전북대병원이 지역 최초로 표적 방사성의약품 치료제 플루빅토를 도입하고 이대목동병원이 PTSD 전문 통합치료센터를 개소함.",
     "links": [
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942344",
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943117"
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943117",
+     "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172144"
+    ]
+   },
+   {
+    "section": "병원",
+    "title": "스마트 병원 시스템 구축",
+    "body": "은평성모병원이 RFID 기술을 활용한 가납 의료기기 통합관리시스템을 국내 최초로 구축함.",
+    "links": [
+     "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1171759"
     ]
    }
   ],
   "implications": [
-   "상급종합병원 구조전환 기조에 맞춰 중증·응급 환자 중심의 진료 역량과 성과 지표 관리 체계를 강화함.",
-   "의료 AI 보상 체계 개편과 연계하여 원내 임상 현장의 AI 솔루션 도입 및 실증 확대를 준비함.",
-   "지역 연계 전공의 수련 모델 성과를 바탕으로 향후 수련 환경 변화에 선제적으로 대응함."
+   "상급종합병원 중증 진료 중심의 의료질평가 개편에 대비하여 중증·희귀질환 치료 역량 강화 및 관련 지표 관리 체계 정비 필요",
+   "성과 기반 의료AI 수가 체계 전환과 정부의 AI 헬스케어 투자 기조에 발맞춘 원내 의료 AI 솔루션 실증 및 도입 검토",
+   "지역 연계 전공의 수련모델 구축 성과를 바탕으로 향후 전공의 정원 배분 및 수련 환경 변화에 선제적으로 대응",
+   "병원 내 인력 운영 효율화 과정에서 발생하는 노사 갈등을 예방하고 보조인력 운영 체계에 대한 합리적인 대안 마련"
   ],
-  "count": 121,
+  "count": 115,
   "picks": 12,
   "model": "gemini-flash-lite-latest",
-  "generatedAt": "2026-12-04 13:39",
-  "sig": "3:7kxmk4"
+  "generatedAt": "2026-12-05 00:34",
+  "sig": "3:ubi1gr"
  }
 }
