@@ -1,6 +1,41 @@
 {
  "days": [
   {
+   "date": "2026-12-05",
+   "from": "2026-12-04",
+   "headline": "정부, 급성기 정신응급 집중치료병상 대폭 확대 및 식약처 내년도 예산 증액 편성",
+   "points": [
+    {
+     "section": "정책",
+     "title": "정신질환 급성기 집중치료병상 확대",
+     "body": "보건복지부가 급성기 정신질환 집중치료병상 328개를 추가 확충해 총 1,115병상으로 확대 운영하고 집중치료실 입원료 등 수가 보상을 강화할 방침임.",
+     "links": [
+      "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492790&tag=&nPage=1"
+     ]
+    },
+    {
+     "section": "정책",
+     "title": "식약처 내년 예산 8,850억원 확정",
+     "body": "식품의약품안전처가 2027년도 예산을 올해 대비 6.4% 증가한 역대 최대 규모인 8,850억 원으로 최종 확정함.",
+     "links": [
+      "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943292"
+     ]
+    }
+   ],
+   "implications": [
+    "보건복지부의 급성기 정신질환 집중치료병상 확충 및 입원료 수가 보상 강화 정책에 맞춘 원내 정신응급 대응 병상 운영 및 수가 연계 방안 검토"
+   ],
+   "count": 2,
+   "picks": 0,
+   "model": "gemini-flash-latest",
+   "generatedAt": "2026-12-05 00:18",
+   "sig": "3:1qsobn9",
+   "links": [
+    "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492790&tag=&nPage=1",
+    "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943292"
+   ]
+  },
+  {
    "date": "2026-12-04",
    "from": "2026-12-03",
    "headline": "식약처 AI 심사보조시스템 도입과 상급종합병원 중증 진료 중심 의료질평가 개편 추진",
@@ -1877,108 +1912,6 @@
     "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1171649",
     "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1171647",
     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942295"
-   ]
-  },
-  {
-   "date": "2026-11-05",
-   "from": "2026-11-04",
-   "headline": "제1차 보건의료발전계획 내 공공병원 별도 수가체계 제안 및 자가면역세포 치료 규제 완화 추진",
-   "points": [
-    {
-     "section": "정책",
-     "title": "공공병원 별도 수가체계 제안",
-     "body": "한국보건사회연구원이 제1차 보건의료발전계획 연구보고서에서 공공병원 별도 수가체계와 가치기반수가 전환을 제안함.",
-     "links": [
-      "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044271"
-     ]
-    },
-    {
-     "section": "정책",
-     "title": "자가면역치료 규제 완화",
-     "body": "복지부가 배양 자가면역세포 치료 위험도를 중위험에서 저위험으로 조정해 선행 임상연구 없이 기존 논문만으로 치료계획 신청이 가능해짐.",
-     "links": [
-      "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044307",
-      "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942259"
-     ]
-    },
-    {
-     "section": "정책",
-     "title": "희귀중증질환 본인부담 인하",
-     "body": "오는 12월부터 희귀 및 중증난치질환자의 건강보험 본인부담률이 10%에서 7%로 인하됨.",
-     "links": [
-      "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044291",
-      "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492435&tag=&nPage=1",
-      "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1171618",
-      "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942230"
-     ]
-    },
-    {
-     "section": "정책",
-     "title": "신설 의대 정원 배정 확정",
-     "body": "교육부와 보건복지부가 국립순천대 60명, 국립경국대 40명의 의과대학 신설 정원을 최종 배정함.",
-     "links": [
-      "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044285",
-      "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492437&tag=&nPage=1",
-      "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1171609",
-      "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942223"
-     ]
-    }
-   ],
-   "implications": [
-    "보건사회연구원의 공공병원 별도 수가체계 및 가치기반수가 전환 제안에 따른 향후 수가 정책 변화 모니터링 필요",
-    "자가면역세포 치료 위험도 조정 및 규제 완화에 따른 원내 첨단재생의료 치료계획 신청 가능성 검토"
-   ],
-   "count": 45,
-   "picks": 1,
-   "model": "gemini-flash-lite-latest",
-   "generatedAt": "2026-11-05 13:34",
-   "sig": "3:tym5fe",
-   "links": [
-    "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044271",
-    "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044307",
-    "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492448&tag=&nPage=1",
-    "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942266",
-    "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942264",
-    "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942268",
-    "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942235",
-    "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942251",
-    "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942259",
-    "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=941453",
-    "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942256",
-    "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044324",
-    "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044325",
-    "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044323",
-    "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044322",
-    "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044291",
-    "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044285",
-    "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044304",
-    "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044287",
-    "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492437&tag=&nPage=1",
-    "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492435&tag=&nPage=1",
-    "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1171618",
-    "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1171617",
-    "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1171609",
-    "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1171597",
-    "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942243",
-    "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942045",
-    "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942230",
-    "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942231",
-    "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942223",
-    "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942221",
-    "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942214",
-    "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942208",
-    "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942205",
-    "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942171",
-    "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1171619",
-    "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1171630",
-    "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1171627",
-    "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1171623",
-    "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1171621",
-    "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1171620",
-    "https://www.mohw.go.kr/board.es?mid=a10501010100&bid=0003&act=view&list_no=1492446&tag=&nPage=1",
-    "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044282",
-    "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492443&tag=&nPage=1",
-    "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942207"
    ]
   }
  ],
