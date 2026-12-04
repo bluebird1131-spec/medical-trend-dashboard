@@ -1916,62 +1916,75 @@
   }
  ],
  "weekly": {
-  "date": "2026-12-04",
-  "from": "2026-11-28",
-  "headline": "2027년도 복지부 예산 확정 및 상급종합병원 중심의 의료질평가 전면 개편 추진",
+  "date": "2026-12-05",
+  "from": "2026-11-29",
+  "headline": "정부가 2027년 예산 확정과 함께 의료질평가 전면 개편, 의료AI 수가 구체화, 중환자실 정보 통합 등 보건의료 제도 전반의 대수술을 추진함.",
   "points": [
    {
     "section": "정책",
     "title": "의료AI 수가 체계 구체화",
-    "body": "정부는 성과 기반의 새로운 의료 인공지능 보상 체계와 관련해 내년 중반 시범 수가 및 정식 수가를 마련할 예정임.",
+    "body": "정부는 성과 기반의 새로운 의료 인공지능 보상 체계와 관련하여 시범 수가 및 정식 수가를 내년 중반쯤 구체화할 예정임.",
     "links": [
      "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943162"
     ]
    },
    {
     "section": "정책",
-    "title": "의료질평가 체계 개편",
-    "body": "보건복지부는 2028년도 의료질평가부터 상급종합병원과 종합병원의 평가 지표를 분리하여 상급종합병원의 중증 진료 역할을 강화함.",
+    "title": "의료질평가 개편 및 예산 확정",
+    "body": "보건복지부는 2028년도 의료질평가부터 상급종합병원과 종합병원의 지표를 분리하여 중증 진료와 지역 거점 역할을 강화하며, 2027년도 복지부 예산은 153조 3,397억 원으로 확정됨.",
     "links": [
      "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492780&tag=&nPage=1",
+     "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045124",
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943268",
      "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943273"
     ]
    },
    {
     "section": "정책",
-    "title": "정신응급 집중치료병상 확충",
-    "body": "보건복지부는 급성기 정신질환 집중치료병상을 1,115개로 확대하고 집중치료실 입원료 등 수가 보상을 강화함.",
+    "title": "필수·정신응급 의료체계 강화",
+    "body": "정부는 급성기 정신질환 집중치료병상을 1,115개로 확대하고 관련 수가 보상을 강화하는 한편, 2027년부터 전국 단위 중환자실 진료정보시스템 구축을 추진함.",
     "links": [
-     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492790&tag=&nPage=1"
+     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492790&tag=&nPage=1",
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943171",
+     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492742&tag=&nPage=1"
     ]
    },
    {
     "section": "정책",
-    "title": "필수의료 수사 가이드라인",
-    "body": "보건복지부는 경찰청 및 의료계와 협의하여 응급실 등 필수의료 분야 의료사고 수사 가이드라인을 연내 마련할 예정임.",
+    "title": "희귀난치질환 보장성 강화",
+    "body": "12월 1일부터 CAR-T 치료제 등 희귀난치질환 치료제에 건강보험이 적용되고, 희귀 및 중증난치질환자의 건강보험 본인부담률이 7%로 인하됨.",
     "links": [
-     "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045111"
+     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492713&tag=&nPage=1",
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943148"
     ]
    },
    {
     "section": "병원",
-    "title": "지역 연계 수련모델 구축",
-    "body": "울산대학교병원은 지역 의료기관과 연계한 다기관 협력수련 시범사업 성과보고회를 개최하고 지역 연계 전공의 수련 모델을 구축함.",
+    "title": "지역 연계 전공의 수련모델 구축",
+    "body": "울산대병원은 지역 의료기관과 연계한 다기관 협력수련 시범사업 성과보고회를 개최하고 지역 연계 전공의 수련 모델을 구축함.",
     "links": [
      "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943188"
+    ]
+   },
+   {
+    "section": "병원",
+    "title": "타지역 병원 첨단 치료제 도입",
+    "body": "전북대병원은 전북 지역 최초로 진행성 전립선암 환자를 위한 표적 방사성의약품 치료제 플루빅토를 도입함.",
+    "links": [
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943117"
     ]
    }
   ],
   "implications": [
-   "2028년 의료질평가 개편에 대비하여 상급종합병원으로서 중증 진료 중심의 실적과 지표를 선제적으로 관리해야 함.",
-   "내년 중반 구체화되는 의료AI 시범·정식 수가 도입에 맞춰 원내 AI 기반 의료서비스의 도입 및 청구 방안을 검토해야 함.",
-   "다기관 협력수련 시범사업 성과를 바탕으로 전공의 수련 환경 변화와 지역 연계 수련 모델을 지속 고도화해야 함."
+   "2028년 상급종합병원 의료질평가 지표가 중증 진료 중심으로 개편됨에 따라 이에 맞춘 진료 실적 및 중증환자 비율 관리 체계를 강화함.",
+   "내년 중반 구체화될 의료AI 시범 수가 및 정식 수가 도입 일정에 대비하여 원내 의료AI 솔루션 활용 방안을 검토함.",
+   "정부의 전국 단위 중환자실 진료정보시스템 구축 추진에 발맞추어 원내 중환자실 정보 통합 및 전원 체계 정비를 준비함."
   ],
-  "count": 26,
+  "count": 25,
   "picks": 2,
   "model": "gemini-flash-lite-latest",
-  "generatedAt": "2026-12-04 13:39",
-  "sig": "3:tkrlk0"
+  "generatedAt": "2026-12-05 01:34",
+  "sig": "3:1ufsypk"
  },
  "monthly": {
   "date": "2026-12-05",
