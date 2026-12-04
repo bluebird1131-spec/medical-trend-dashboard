@@ -22148,6 +22148,76 @@
    "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045141",
    "자료수집",
    ""
+  ],
+  [
+   "2026-12-04",
+   "보건복지부(보도자료)",
+   "정신응급 상황에 제때 치료받도록 급성기 집중치료병상 1,115개로 확대",
+   "필요",
+   "국가정책/수가제도",
+   "[필요-병상확대수가] 보건복지부가 급성기 정신질환 집중치료병상 328개를 추가 확충해 총 1,115병상을 운영하고 집중치료실 입원료 등 수가 보상을 강화함.",
+   "보건복지부",
+   "전국",
+   "2026-12-04",
+   "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492790&tag=&nPage=1",
+   "자료수집",
+   ""
+  ],
+  [
+   "2026-12-04",
+   "메디컬타임즈",
+   "가다실9 국가접종 시대…771억 확정에 비급여 시장 '출렁'",
+   "필요",
+   "국가정책/수가제도",
+   "[필요-국가접종확대] 2027년도 HPV 국가예방접종 예산이 771억원으로 확정되어 접종 백신이 9가로 전환되고 대상이 12~26세 여성 전체로 확대됨.",
+   "질병관리청",
+   "전국",
+   "2026-12-03",
+   "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172315",
+   "자료수집",
+   ""
+  ],
+  [
+   "2026-12-04",
+   "데일리메디",
+   "식약처, 내년 예산 역대 최대 ‘8850억원’",
+   "필요",
+   "국가정책/수가제도",
+   "[필요-예산확정] 식품의약품안전처가 2027년도 예산을 올해보다 6.4% 증가한 8850억 원으로 최종 확정함.",
+   "식품의약품안전처",
+   "전국",
+   "2026-12-04",
+   "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943292",
+   "자료수집",
+   ""
+  ],
+  [
+   "2026-12-04",
+   "데일리메디",
+   "의료질평가 개편…상급종병·종합병원 분리",
+   "필요",
+   "국가정책/수가제도",
+   "[필요-의료질평가개편] 상급종합병원과 종합병원의 기능을 분리해 2028년부터 의료질평가 체계를 전면 개편함.",
+   "보건복지부",
+   "전국",
+   "2026-12-03",
+   "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943273",
+   "자료수집",
+   ""
+  ],
+  [
+   "2026-12-04",
+   "데일리메디",
+   "“병원 중환자실 정보 통합, 환자 전원체계가 관건”",
+   "필요",
+   "국가정책/수가제도",
+   "[필요-중환자실정보통합] 복지부가 2027년부터 전국 단위 중환자실 진료정보시스템 구축을 추진함.",
+   "보건복지부",
+   "전국",
+   "2026-12-03",
+   "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943171",
+   "자료수집",
+   ""
   ]
  ],
  "thumbs": {
@@ -23033,7 +23103,11 @@
   "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045112": "https://cdn.docdocdoc.co.kr/news/thumbnail/202612/3045112_3049154_3417_v150.jpg",
   "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045111": "https://cdn.docdocdoc.co.kr/news/thumbnail/202612/3045111_3049149_1936_v150.jpg",
   "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943268": "https://dailymedi.com/data/news_cont/2612/thumb-d20261203_3698635698_HUzbQKa7_fe47c536c11f05a7ab35ff4048a36da2be41c32f_800x589.jpg",
-  "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045141": "https://cdn.docdocdoc.co.kr/news/thumbnail/202612/3045141_3049189_5829_v150.jpg"
+  "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045141": "https://cdn.docdocdoc.co.kr/news/thumbnail/202612/3045141_3049189_5829_v150.jpg",
+  "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172315": "https://pds.medicaltimes.com/Thumnail/20261203/1796263327.png",
+  "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943292": "https://dailymedi.com/data/news_file/sns/thumb-3555416490_0Us5mT87_d998b3a7855a3c04b0c4591a1b3b9e52b9924485_800x400.jpg",
+  "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943273": "https://dailymedi.com/data/news_cont/2612/thumb-d20261203_1995129417_mXC1kv73_5550d32c874daa1a42470a416feda5d5af2d4f74_800x589.jpg",
+  "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943171": "https://dailymedi.com/data/news_file/sns/thumb-990878898_WZpCc2UD_ef91f10a9ba02b5d579a2c2d6e713ad1dd19a144_800x400.jpg"
  },
- "fetchedAt": "2026-12-04 10:31"
+ "fetchedAt": "2026-12-04 13:37"
 }
