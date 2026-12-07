@@ -1,6 +1,69 @@
 {
  "days": [
   {
+   "date": "2026-12-08",
+   "from": "2026-12-07",
+   "headline": "상급종합병원 지정 경쟁과 개정 의료법 시행에 따른 의료계 동향",
+   "points": [
+    {
+     "section": "병원",
+     "title": "중앙대광명병원 부정맥 시술 1000건 돌파",
+     "body": "중앙대광명병원 부정맥센터가 방사선 제로 펄스장 절제술 등의 최신 기술을 도입해 개소 2년 만에 성과를 달성함.",
+     "links": [
+      "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943411"
+     ]
+    },
+    {
+     "section": "정책",
+     "title": "제6기 상급종합병원 지정 발표 임박",
+     "body": "보건복지부가 12월 말 제6기 상급종합병원 지정을 발표할 예정인 가운데 총 63개 병원이 신청하여 경쟁이 치열함.",
+     "links": [
+      "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172359"
+     ]
+    },
+    {
+     "section": "정책",
+     "title": "전자의무기록 단순 열람 접속기록 보관 의무화",
+     "body": "12월 10일부터 개정 의료법이 시행되어 전자의무기록 수정뿐 아니라 단순 열람 시에도 접속기록 보관이 의무화됨.",
+     "links": [
+      "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172372"
+     ]
+    },
+    {
+     "section": "정책",
+     "title": "2027년 성인 암생존자통합지지사업 공모",
+     "body": "보건복지부가 암 생존자와 가족을 지원하는 2027년 성인 암생존자통합지지사업의 수행기관 신규 선정을 공모함.",
+     "links": [
+      "https://www.mohw.go.kr/board.es?mid=a10501010100&bid=0003&act=view&list_no=1492807&tag=&nPage=1"
+     ]
+    },
+    {
+     "section": "정책",
+     "title": "의료-요양 통합돌봄사업 운영 결과 조사",
+     "body": "국민건강보험공단이 올해 전국 확대된 의료-요양 통합돌봄사업의 운영 결과 조사를 위한 위탁사업 공고를 진행함.",
+     "links": [
+      "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942873"
+     ]
+    }
+   ],
+   "implications": [
+    "중앙대광명병원의 방사선 제로 펄스장 절제술 등 최신 부정맥 치료 기술 도입 사례 벤치마킹 검토",
+    "개정 의료법 시행에 따른 전자의무기록(EMR) 단순 열람 접속기록 보관 시스템 점검"
+   ],
+   "count": 5,
+   "picks": 0,
+   "model": "gemini-flash-lite-latest",
+   "generatedAt": "2026-12-08 00:06",
+   "sig": "3:1jegb2t",
+   "links": [
+    "https://www.mohw.go.kr/board.es?mid=a10501010100&bid=0003&act=view&list_no=1492807&tag=&nPage=1",
+    "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172359",
+    "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172372",
+    "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943411",
+    "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942873"
+   ]
+  },
+  {
    "date": "2026-12-07",
    "from": "2026-12-06",
    "headline": "제6기 상급종합병원 지정 발표를 앞두고 정부 정책과 타병원 첨단 시술 성과가 이어짐",
@@ -1804,171 +1867,68 @@
     "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044375",
     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942342"
    ]
-  },
-  {
-   "date": "2026-11-07",
-   "from": "2026-11-06",
-   "headline": "국내 주요 병원들의 첨단 스마트 진료 시스템 도입과 보건복지부의 공공보건의료 기본계획 추진",
-   "points": [
-    {
-     "section": "병원",
-     "title": "웨어러블 모니터링 기반 스마트병동",
-     "body": "성애병원이 웨어러블 환자 모니터링 시스템을 도입해 스마트병동을 오픈함.",
-     "links": [
-      "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044355"
-     ]
-    },
-    {
-     "section": "병원",
-     "title": "PDA 진료 과정 관리 시스템 고도화",
-     "body": "양산부산대병원이 환자 확인을 넘어 진료 과정까지 관리하는 PDA 시스템의 활용 범위를 확대함.",
-     "links": [
-      "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044342"
-     ]
-    },
-    {
-     "section": "정책",
-     "title": "제3차 공공보건의료 기본계획 공개",
-     "body": "정부가 국립대병원을 중증 최종치료 기관으로 육성하고 지방의료원을 재편하는 제3차 공공보건의료 기본계획안을 공개함.",
-     "links": [
-      "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044333"
-     ]
-    },
-    {
-     "section": "정책",
-     "title": "희귀질환 치료제 신속등재 시범사업",
-     "body": "보건복지부가 희귀질환 치료제 접근성 강화를 위해 비용효과성 평가를 유예하는 신속등재 시범사업 대상 5개 약제를 선정함.",
-     "links": [
-      "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492464&tag=&nPage=1",
-      "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044343",
-      "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942317"
-     ]
-    }
-   ],
-   "implications": [
-    "상급종합병원으로서 중증 최종치료 역량 강화를 요구하는 제3차 공공보건의료 기본계획에 맞춘 대응 전략 검토",
-    "환자 안전과 진료 효율성 제고를 위한 웨어러블 모니터링 및 PDA 기반 스마트병동 시스템 벤치마킹",
-    "원내 환자 안전 확보를 위한 진료현장 보안 강화 및 폭력 예방 대책 점검"
-   ],
-   "count": 46,
-   "picks": 0,
-   "model": "gemini-flash-lite-latest",
-   "generatedAt": "2026-11-07 13:33",
-   "sig": "3:vltsrn",
-   "links": [
-    "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942344",
-    "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044366",
-    "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044373",
-    "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044353",
-    "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492468&tag=&nPage=1",
-    "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492464&tag=&nPage=1",
-    "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492463&tag=&nPage=1",
-    "https://www.mohw.go.kr/board.es?mid=a10501010100&bid=0003&act=view&list_no=1492465&tag=&nPage=1",
-    "https://www.mohw.go.kr/board.es?mid=a10501010100&bid=0003&act=view&list_no=1492461&tag=&nPage=1",
-    "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1171653",
-    "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942313",
-    "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942300",
-    "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942303",
-    "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942304",
-    "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942293",
-    "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942297",
-    "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942294",
-    "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942302",
-    "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942292",
-    "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942287",
-    "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942298",
-    "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942252",
-    "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044341",
-    "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044343",
-    "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044342",
-    "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044345",
-    "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044306",
-    "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044335",
-    "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044333",
-    "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044332",
-    "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1171657",
-    "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1171655",
-    "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942330",
-    "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942319",
-    "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942317",
-    "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942315",
-    "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942311",
-    "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044364",
-    "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044362",
-    "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044359",
-    "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044355",
-    "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044352",
-    "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942334",
-    "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942322",
-    "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=941778",
-    "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044375"
-   ]
   }
  ],
  "weekly": {
-  "date": "2026-12-07",
-  "from": "2026-12-01",
-  "headline": "정부가 상급종합병원 중증 진료 개편과 의료AI·정신응급 보상 등 보건의료 정책 전반을 대폭 추진함.",
+  "date": "2026-12-08",
+  "from": "2026-12-02",
+  "headline": "보건복지부 예산 증액과 상급종합병원 및 의료질평가 제도 개편을 통한 필수의료·중증 진료 중심의 정책 가속화",
   "points": [
    {
     "section": "정책",
-    "title": "의료AI·수가 체계 개편",
-    "body": "정부가 내년 중반 성과 기반의 새로운 의료 인공지능 시범 수가 및 정식 수가를 구체화할 예정임. 식약처는 의약품 허가심사를 지원하는 AI 심사보조시스템 심비를 정식 운영함.",
+    "title": "보건복지부 예산 153조 확정",
+    "body": "2027년도 보건복지부 예산이 153조 3,397억원으로 확정되었으며 전공의 수련환경 개선 예산 등이 반영됨.",
     "links": [
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943162",
-     "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045112",
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943232"
+     "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045124",
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943268"
     ]
    },
    {
     "section": "정책",
-    "title": "의료질평가 및 상급종병 개편",
-    "body": "복지부가 2028년도 의료질평가부터 상급종합병원과 종합병원의 평가 지표를 분리하여 상급종합병원은 중증 진료에 집중하도록 개편함. 12월 말 제6기 상급종합병원 지정을 발표할 예정임.",
+    "title": "의료질평가 및 상급종합병원 개편",
+    "body": "복지부가 상급종합병원과 종합병원의 기능을 분리하여 2028년도 의료질평가부터 각각 중증 진료와 지역 거점 역할에 집중하도록 개편함.",
     "links": [
-     "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172359",
      "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492780&tag=&nPage=1",
      "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943273"
     ]
    },
    {
     "section": "정책",
-    "title": "정신응급 및 필수의료 강화",
-    "body": "복지부가 급성기 정신질환 집중치료병상을 총 1,115개로 확대하고 관련 수가 보상을 강화함. 경찰청 및 의료계와 협의하여 필수의료 분야 의료사고 수사 가이드라인을 연내 마련할 예정임.",
+    "title": "정신응급 및 필수의료 제도 정비",
+    "body": "급성기 정신질환 집중치료병상을 1,115개로 확대하고 집중치료실 입원료 등 수가 보상을 강화함.",
     "links": [
-     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492790&tag=&nPage=1",
-     "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045111",
-     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492742&tag=&nPage=1"
+     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492790&tag=&nPage=1"
     ]
    },
    {
     "section": "정책",
-    "title": "복지부 예산 및 제도 정비",
-    "body": "2027년도 보건복지부 예산이 153조 3,397억원으로 확정되었으며 전공의 수련환경 개선 예산이 반영됨. 12월 10일부터 EMR 수정뿐 아니라 단순 열람 시에도 접속기록 보관이 의무화됨.",
+    "title": "디지털헬스케어법 및 EMR 규제",
+    "body": "국회 보건복지위원회 소위에서 디지털헬스케어법 제정안이 수정의결되었으며 12월 10일부터 EMR 단순 열람 시에도 접속기록 보관이 의무화됨.",
     "links": [
      "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172372",
-     "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045124",
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943268"
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943214"
     ]
    },
    {
     "section": "병원",
-    "title": "울산대병원 수련모델 구축",
-    "body": "울산대병원이 지역 의료기관과 연계한 다기관 협력수련 시범사업 성과보고회를 개최하고 지역 연계 전공의 수련 모델을 구축함.",
+    "title": "대형병원 첨단 시술 성과 달성",
+    "body": "중앙대광명병원이 부정맥 시술 누적 2000례를 달성하고 서울아산병원이 후복막 부신절제술 2000례를 기록함.",
     "links": [
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943188"
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943411",
+     "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172357"
     ]
    }
   ],
   "implications": [
-   "상급종합병원 중증 진료 중심의 의료질평가 개편과 제6기 지정 발표에 발맞추어 중증 환자 진료 비중과 지표 관리를 철저히 준비해야 함.",
-   "내년 중반 구체화될 의료AI 시범·정식 수가 도입에 대비하여 원내 인공지능 기반 의료서비스 도입과 실증을 선제적으로 검토해야 함.",
-   "전자의무기록(EMR) 단순 열람 시 접속기록 보관 의무화(12월 10일 시행)에 따라 원내 전산 보안 및 의무기록 관리 체계를 점검해야 함."
+   "2028년 의료질평가 전면 개편에 대비하여 상급종합병원으로서 중증 진료 지표 관리 및 역량 강화 체계 정비",
+   "개정 의료법 시행에 따른 전자의무기록(EMR) 단순 열람 및 수정 접속기록 보관 의무 준수를 위한 원내 시스템 점검",
+   "성인 암생존자통합지지사업 등 보건복지부 신규 수행기관 공모 사업 참여 검토"
   ],
-  "count": 26,
-  "picks": 2,
+  "count": 22,
+  "picks": 0,
   "model": "gemini-flash-lite-latest",
-  "generatedAt": "2026-12-07 13:36",
-  "sig": "3:13mbbsb"
+  "generatedAt": "2026-12-08 00:08",
+  "sig": "3:r446qa"
  },
  "monthly": {
   "date": "2026-12-07",
