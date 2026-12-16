@@ -1872,86 +1872,99 @@
   "sig": "3:k66m87"
  },
  "monthly": {
-  "date": "2026-12-16",
-  "from": "2026-11-17",
-  "headline": "상급종합병원 구조 전환과 성과 중심의 수가 개편 및 의료 AI·디지털헬스 육성 추진",
+  "date": "2026-12-17",
+  "from": "2026-11-18",
+  "headline": "정부는 상급종합병원 중증 기능 강화와 공공정책급여 신설, 의료 AI 보상 체계화 등 지역·필수의료 중심 구조 개편을 본격 추진함.",
   "points": [
    {
     "section": "정책",
-    "title": "제6기 상급종합병원 지정 및 의료질평가 개편",
-    "body": "보건복지부가 12월 말 제6기 상급종합병원 지정을 발표할 예정인 가운데 총 63개 병원이 신청하였으며, 2028년도 의료질평가부터 상급종합병원과 종합병원의 지표를 분리하여 중증 진료 역할을 강화함.",
+    "title": "제6기 상급종합병원 지정 및 중증 중심 개편",
+    "body": "보건복지부는 3년간 400~500억원이 지원되는 제6기 상급종합병원 지정을 앞두고 63개 신청 병원에 대한 심사를 진행 중임. 2028년도 의료질평가부터 상급종합병원과 종합병원의 평가 지표를 분리하여 상급종합병원의 중증 진료 집중을 유도할 방침임.",
     "links": [
      "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172359",
      "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492780&tag=&nPage=1",
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943273"
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943273",
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942805"
     ]
    },
    {
     "section": "정책",
-    "title": "의료 AI 시범·정식 수가 추진 및 디지털헬스 입법",
-    "body": "정부가 단순 도입 방식에서 벗어난 환자 성과 기반의 의료 AI 보상 체계를 마련하여 내년 중반 시범·정식 수가를 구체화할 예정이며, 디지털헬스케어법 제정안이 보건복지위 소위를 통과함.",
+    "title": "EMR 열람 기록 보관 의무화 및 보안 강화",
+    "body": "개정 의료법 시행에 따라 전자의무기록(EMR) 수정뿐 아니라 단순 열람 시에도 접속기록 보관이 의무화됨. 보건의료데이터 활용 가이드라인 개정 및 디지털헬스케어법 심사 등 데이터 보안과 활용을 체계화하는 정책이 추진됨.",
+    "links": [
+     "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172372",
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943214",
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943017"
+    ]
+   },
+   {
+    "section": "정책",
+    "title": "성과 기반 의료 AI 수가 체계 도입 추진",
+    "body": "정부는 단순 도입 보상을 탈피하고 환자 치료 성과와 임상 편익에 기반한 의료 AI 시범 수가 및 정식 수가 안을 구체화할 예정임. 의료 현장과 AI 민간 투자를 연계하고 AX 실증을 촉진하는 지원책이 병행 추진됨.",
     "links": [
      "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943162",
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943214",
+     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492577&tag=&nPage=1",
      "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1171951",
      "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1171929"
     ]
    },
    {
     "section": "정책",
-    "title": "필수의료 및 공공정책급여 도입과 수당 조정",
-    "body": "환자가 적은 지역에서도 필수진료체계를 유지하도록 공공정책급여 신설과 지역 가산분 본인부담 면제를 추진하는 한편, 예산 부족으로 필수의료 분야 전공의·전임의 수련수당이 조정됨.",
+    "title": "지역·필수의료 보상 위한 공공정책급여 신설",
+    "body": "행위량 중심 수가에서 탈피하여 지역 필수진료체계 유지를 지원하는 공공정책급여와 지역가산 본인부담 면제가 입법예고됨. 7개 질병군 포괄수가 전면 개정과 과보상 검체·영상 수가 인하 등 필수의료 중심 수가 불균형 해소가 추진됨.",
     "links": [
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943235",
      "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492688&tag=&nPage=1",
      "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044969",
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943062"
+     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492696&tag=&nPage=1",
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943062",
+     "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044980",
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942985"
     ]
    },
    {
     "section": "정책",
-    "title": "수도권·비수도권 전공의 정원 5대 5 배분 추진",
-    "body": "정부가 지역 간 의료 불균형 해소를 위해 2027년도 전공의 정원을 수도권과 비수도권에 5대 5로 배분하는 방안을 추진하면서 의료계 내에서 부실수련 우려 등 반발이 확산됨.",
+    "title": "급성기 정신응급 및 필수의료 안전망 확충",
+    "body": "정신응급 대응을 위한 급성기 집중치료병상을 1,115개로 확대하고 관련 수가 보상을 강화하는 방안이 발표됨. 응급환자 진료 동의 요건 완화 및 응급실 의료진 보호 조치 등 필수 진료 현장 인프라 개선이 병행됨.",
     "links": [
+     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492790&tag=&nPage=1",
+     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492800&tag=&nPage=1",
+     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492742&tag=&nPage=1",
+     "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172137",
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942971"
+    ]
+   },
+   {
+    "section": "병원",
+    "title": "울산대병원 지역 연계 전공의 수련모델 구축",
+    "body": "울산대학교병원이 지역 의료기관과 연계한 다기관 협력수련 시범사업 성과를 공유하며 지역완결형 수련 모델을 구축함. 수도권-비수도권 전공의 정원 배분 정책과 연계된 안정적 지역 필수의료 인력 양성 기반으로 주목받음.",
+    "links": [
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943188",
      "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942878"
     ]
    },
    {
-    "section": "정책",
-    "title": "국가시험 AI 부정행위 방지 감독 강화",
-    "body": "한국보건의료인국가시험원이 AI 스마트안경 등 첨단기기를 이용한 부정행위를 차단하기 위해 컴퓨터시험(CBT) 중심의 국가시험 감독 방식과 시험장 통제를 대폭 강화함.",
-    "links": [
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942695",
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943038"
-    ]
-   },
-   {
     "section": "병원",
-    "title": "지역 연계 전공의 수련모델 구축",
-    "body": "울산대병원이 지역 의료기관과 연계한 다기관 협력수련 시범사업 성과보고회를 개최하고 지역 연계 전공의 수련 모델을 구축함.",
-    "links": [
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943188"
-    ]
-   },
-   {
-    "section": "병원",
-    "title": "타지역 대학병원 첨단 의료기술 도입",
-    "body": "중앙대광명병원이 최신 기술을 도입해 부정맥 시술 누적 2000례를 달성했고, 전북대병원은 지역 최초로 전립선암 표적 방사성의약품 치료제 플루빅토를 도입함.",
+    "title": "특성화 센터 개소 및 첨단 수술 술기 확산",
+    "body": "이대목동병원 PTSD 전문 통합치료센터 개소 및 중앙대광명병원 펄스장 절제술 2000례 달성 등 특화 센터 육성이 이어짐. 전북대병원 표적치료제 플루빅토 도입과 원주세브란스기독병원 로봇 기관지내시경 도입 등 비수도권 첨단 기술 도입도 지속됨.",
     "links": [
      "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943411",
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943117"
+     "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172357",
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943117",
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942967",
+     "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172144"
     ]
    }
   ],
   "implications": [
-   "제6기 상급종합병원 지정 및 2028년 의료질평가 개편에 대비하여 중증 진료 중심의 인프라와 지표 관리 체계를 강화해야 함.",
-   "정부의 성과 기반 의료 AI 보상 체계 도입 및 디지털헬스케어 정책에 발맞추어 원내 AI 솔루션 실증 및 임상 성과 데이터를 축적해야 함.",
-   "수도권·비수도권 전공의 정원 5대 5 배분 기조와 다기관 협력수련 시범사업 성과를 바탕으로 지역 연계 수련 내실화를 도모해야 함."
+   "제6기 상급종합병원 유지 및 2028년 의료질평가 개편에 대비한 중증·응급 중심 진료역량 강화 및 평가 지표 관리 필요.",
+   "개정 의료법에 따른 EMR 단순 열람 접속기록 관리 시스템 보완 및 보건의료데이터 보안 관리 체계 점검 추진.",
+   "공공정책급여 및 지역가산 신설 기조에 맞추어 권역 필수진료 유지와 연계된 건강보험 수가 수혜 방안 검토.",
+   "기구축한 다기관 협력 전공의 수련체계를 고도화하고 정부의 의료 AI 성과 기반 수가 시범사업 참여를 통한 디지털 진료 경쟁력 확보 검토."
   ],
-  "count": 79,
-  "picks": 5,
-  "model": "gemini-flash-lite-latest",
-  "generatedAt": "2026-12-16 00:07",
-  "sig": "3:10vqb7r"
+  "count": 75,
+  "picks": 4,
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-17 00:36",
+  "sig": "3:nnu0s6"
  }
 }
