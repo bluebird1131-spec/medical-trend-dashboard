@@ -1872,14 +1872,14 @@
   "sig": "3:k66m87"
  },
  "monthly": {
-  "date": "2026-12-18",
-  "from": "2026-11-19",
-  "headline": "정부는 상급종합병원 구조전환과 필수의료 수가 개편을 중심으로 보건의료 체계 혁신을 가속화함",
+  "date": "2026-12-19",
+  "from": "2026-11-20",
+  "headline": "보건의료체계가 상급종합병원 중증 중심 개편과 필수의료 수가·지원 강화 중심으로 재편됨",
   "points": [
    {
     "section": "정책",
-    "title": "상급종합병원 지정 및 의료질평가 개편",
-    "body": "보건복지부가 제6기 상급종합병원 지정 신청을 받아 경쟁을 진행 중이며, 2028년도 의료질평가부터 상급종합병원과 종합병원의 지표를 분리하여 중증 진료와 지역 거점 역할을 각각 강화할 예정임.",
+    "title": "상급종합병원 구조전환 및 의료질평가 개편",
+    "body": "보건복지부가 제6기 상급종합병원 지정 신청 접수를 진행 중인 가운데, 2028년도 의료질평가 지표를 전면 분리하여 상급종합병원은 중증 진료, 종합병원은 지역 거점 역할에 집중하도록 개편함.",
     "links": [
      "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172359",
      "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492780&tag=&nPage=1",
@@ -1888,9 +1888,33 @@
    },
    {
     "section": "정책",
-    "title": "의료AI 수가 보상 및 심사체계 구축",
-    "body": "정부가 성과 기반의 의료 인공지능 시범 수가 및 정식 수가를 내년 중반쯤 구체화할 예정이며, 식약처는 의약품 허가심사에 AI 시스템을 도입하고 있음.",
+    "title": "필수·지역의료 수가 보상 및 공공정책급여 도입",
+    "body": "정부가 환자가 적은 지역에서도 필수진료체계를 유지하도록 성과 기반 진료비 차등 지급과 공공정책급여를 신설하고, 지역 가산분 본인부담 면제와 의료사고 수사 가이드라인 마련을 추진함.",
     "links": [
+     "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045111",
+     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492688&tag=&nPage=1",
+     "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044969",
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943062"
+    ]
+   },
+   {
+    "section": "정책",
+    "title": "희귀·난치질환 건강보험 보장성 강화",
+    "body": "12월부터 B세포 림프종 CAR-T 치료제 림카토주 등 희귀·난치질환 치료제의 건강보험 적용이 확대되고, 희귀·중증난치질환자의 본인부담률이 10%에서 7%로 인하됨.",
+    "links": [
+     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492713&tag=&nPage=1",
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943148",
+     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492645&tag=&nPage=1",
+     "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044824",
+     "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172054"
+    ]
+   },
+   {
+    "section": "정책",
+    "title": "의료 AI 및 디지털헬스케어 제도 정비",
+    "body": "식약처의 의약품 허가심사 AI 보상 체계와 한국보건의료연구원의 의료AI 시범 수가 및 정식 수가 구체화가 추진되며, 전자의무기록 단순 열람 시 접속기록 보관이 의무화됨.",
+    "links": [
+     "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172372",
      "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943162",
      "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045112",
      "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943232"
@@ -1898,68 +1922,41 @@
    },
    {
     "section": "정책",
-    "title": "필수의료 및 지역완결 의료 수가 보상",
-    "body": "환자가 적은 지역에서도 필수진료체계를 유지하도록 공공정책급여가 신설되고 지역 가산분 본인부담 면제가 추진되며, 7개 질병군 포괄수가가 6년 만에 전면 개정됨.",
+    "title": "전공의 수련 체계 및 정원 배분 추진",
+    "body": "정부가 수도권과 비수도권 전공의 정원을 5대 5로 배분하는 방안을 추진하고, 울산대병원이 다기관 협력수련 시범사업 성과보고회를 개최함.",
     "links": [
-     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492688&tag=&nPage=1",
-     "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044969",
-     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492696&tag=&nPage=1",
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943062",
-     "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044980",
-     "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172205"
-    ]
-   },
-   {
-    "section": "정책",
-    "title": "희귀·난치질환 보장성 강화 및 지원",
-    "body": "12월부터 CAR-T 치료제 등 희귀·난치질환 치료제에 건강보험이 적용되고 본인부담률이 인하되며, 77개 질환이 국가관리대상 희귀질환으로 신규 지정됨.",
-    "links": [
-     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492713&tag=&nPage=1",
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943148",
-     "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044825",
-     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492645&tag=&nPage=1",
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942916",
-     "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044824",
-     "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172054"
-    ]
-   },
-   {
-    "section": "정책",
-    "title": "전공의 수련 환경 및 인력 정책 추진",
-    "body": "정부가 2027년도 전공의 정원을 수도권과 비수도권에 5대 5로 배분하는 방안을 추진하는 한편, 전공의 수련환경 개선 예산이 확정됨.",
-    "links": [
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943268",
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943188",
      "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942878"
     ]
    },
    {
     "section": "병원",
-    "title": "타지역 병원 첨단 치료 및 로봇 도입",
-    "body": "중앙대광명병원이 최신 펄스장 절제술로 부정맥 시술 2000례를 달성했고, 원주세브란스기독병원은 강원 지역 최초로 로봇 기관지내시경을 도입함.",
+    "title": "최신 로봇수술 및 첨단 치료 도입",
+    "body": "중앙대광명병원이 펄스장 절제술 등 첨단 기술로 부정맥 시술 누적 2000례를 달성하고, 전북대병원이 지역 최초로 전립선암 방사성의약품 치료제를 도입함.",
     "links": [
      "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943411",
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942967"
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943117"
     ]
    },
    {
     "section": "병원",
-    "title": "타지역 병원 특성화센터 성과 창출",
-    "body": "서울아산병원이 최소침습 부신절제술 아시아 최단기간 2000례를 달성했으며, 이대목동병원은 국내 최초로 PTSD 전문 통합치료센터를 개소함.",
+    "title": "특성화 센터 개소 및 전문 인프라 확충",
+    "body": "이대목동병원이 국내 최초로 PTSD 전문 통합치료센터를 개소하고, 원주세브란스기독병원이 강원 지역 최초로 로봇 기관지내시경을 도입함.",
     "links": [
-     "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172357",
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942967",
      "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172144"
     ]
    }
   ],
   "implications": [
-   "제6기 상급종합병원 지정 경쟁과 개편되는 의료질평가 체계에 대비하여 중증 진료 중심의 운영 체계를 고도화해야 함",
-   "정부의 성과 기반 의료AI 시범 수가 도입 일정에 맞춰 원내 AI 기반 의료서비스의 도입 및 수가 적용 방안을 준비해야 함",
-   "지역 연계 전공의 수련 시범사업 성과를 바탕으로 정부의 비수도권 전공의 배분 정책과 연계한 수련 모델을 지속해서 정비해야 함"
+   "제6기 상급종합병원 지정 및 2028년 의료질평가 개편에 대비하여 중증 진료 중심의 진료 실적과 체계를 철저히 관리함.",
+   "정부의 필수·지역의료 수가 보상 및 공공정책급여 도입 기조에 맞춰 원내 필수진료 체계의 성과 지표 관리 방안을 검토함.",
+   "다기관 협력수련 시범사업 성과를 바탕으로 지역 연계 전공의 수련 모델을 안정적으로 정착시키고 수련환경 개선에 대응함."
   ],
-  "count": 72,
+  "count": 68,
   "picks": 4,
   "model": "gemini-flash-lite-latest",
-  "generatedAt": "2026-12-18 01:06",
-  "sig": "3:1fpkves"
+  "generatedAt": "2026-12-19 00:16",
+  "sig": "3:qckvsp"
  }
 }
