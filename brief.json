@@ -1872,14 +1872,14 @@
   "sig": "3:k66m87"
  },
  "monthly": {
-  "date": "2026-12-20",
-  "from": "2026-11-21",
-  "headline": "정부는 상급종합병원 중증 기능 강화와 지역·필수의료 보상 체계 혁신을 본격화하고 의료 데이터·AI 법제화를 가속하는 추세임.",
+  "date": "2026-12-22",
+  "from": "2026-11-23",
+  "headline": "정부는 상급종합병원 구조전환과 의료 AI 수가 도입을 추진하며 필수·지역의료 중심의 보건의료 체계 개편을 가속화하고 있음",
   "points": [
    {
     "section": "정책",
-    "title": "상급종합병원 중증 전환 및 평가 개편",
-    "body": "복지부는 3년간 400~500억 원 규모 지원이 걸린 제6기 상급종합병원 지정을 앞두고 63개 병원의 신청을 접수함. 아울러 2028년부터 상급종합병원과 종합병원의 의료질평가 지표를 전면 분리해 중증 진료와 지역 거점 역할을 차별화하여 평가할 방침임.",
+    "title": "상급종합병원 지정 및 의료질평가 개편",
+    "body": "보건복지부가 제6기 상급종합병원 지정을 추진하는 동시에, 2028년도 의료질평가 지표를 상급종합병원은 중증 진료, 종합병원은 지역 거점 역할에 집중하도록 전면 개편함.",
     "links": [
      "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172359",
      "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492780&tag=&nPage=1",
@@ -1888,81 +1888,70 @@
    },
    {
     "section": "정책",
-    "title": "의료AI·전자의무기록 규제 정비",
-    "body": "정부는 성과 기반 의료AI 시범 및 정식 수가 체계를 내년 중반 구체화하고 관련 법안 심의를 통과시킴. 또한 12월 10일부터 개정 의료법을 시행하여 전자의무기록 단순 열람 접속기록 보관을 의무화함.",
+    "title": "의료 AI 보상 및 디지털헬스케어 제도화",
+    "body": "정부가 성과 기반의 의료 인공지능 시범 수가 및 정식 수가 구체화를 예고했으며, 보건의료정보 연구활용을 위한 디지털헬스케어법 제정이 추진됨.",
     "links": [
-     "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172372",
      "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943162",
      "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943214"
     ]
    },
    {
     "section": "정책",
-    "title": "공공정책급여 및 행위량 탈피 수가 개편",
-    "body": "보건복지부는 진료행위량 중심에서 벗어나 공공정책급여와 지역가산, 성과 기반 차등 보상 도입을 입법예고함. 검체·특수영상 수가를 인하하는 한편 맹장 수술 등 7개 질병군 포괄수가 개정과 비대면진료 정규 수가화를 추진함.",
+    "title": "수가 체계 혁신 및 공공정책급여 도입",
+    "body": "심평원이 진료행위량 중심 수가를 탈피하여 검체 및 특수영상 수가를 인하하고, 필수진료체계 유지를 위한 공공정책급여와 성과 차등제를 도입함.",
     "links": [
      "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492688&tag=&nPage=1",
      "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044969",
-     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492696&tag=&nPage=1",
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943092",
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943062",
-     "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044980",
-     "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172205",
      "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942985"
     ]
    },
    {
     "section": "정책",
-    "title": "필수·응급의료 법적·제도적 안전망 확충",
-    "body": "정부는 응급환자 진료 시 보호자 동의 요건을 완화하고 응급실 폭행 가해자 퇴거·출입 제한 및 수사 가이드라인 마련을 추진함. 더불어 정신질환 급성기 집중치료병상을 1,115병상으로 확대하고 관련 수가 보상을 강화함.",
+    "title": "희귀·중증난치질환 보장성 강화",
+    "body": "희귀 및 중증난치질환자의 건강보험 본인부담률이 10%에서 7%로 인하되고 국산 첫 CAR-T 치료제 림카토주 등 희귀·난치질환 치료제에 건강보험이 적용됨.",
     "links": [
-     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492790&tag=&nPage=1",
-     "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045111",
-     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492742&tag=&nPage=1",
-     "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172137",
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942971"
+     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492713&tag=&nPage=1",
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943148",
+     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492645&tag=&nPage=1"
     ]
    },
    {
     "section": "정책",
-    "title": "수도권·지방 전공의 5대5 배분 추진",
-    "body": "정부는 2027년도 전공의 정원의 수도권과 비수도권 5대 5 배분 정책을 추진하며 지역 의료인력 격차 해소를 도모함. 울산대병원 등은 이에 발맞추어 다기관 협력수련 모델을 구축하는 등 지역 연계 수련 체계를 강화함.",
+    "title": "EMR 접속기록 보관 및 EMR 규제",
+    "body": "개정 의료법 시행에 따라 전자의무기록 수정뿐만 아니라 단순 열람 시에도 접속기록 보관이 의무화됨.",
     "links": [
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943188",
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942878"
+     "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172372"
     ]
    },
    {
     "section": "병원",
-    "title": "고난도 질환 표적·최소침습 신기술 도입",
-    "body": "대학병원들을 중심으로 로봇 기관지내시경 아이온과 방사선 제로 펄스장 절제술, 표적 방사성의약품 플루빅토 등 정밀 치료 기술 도입이 확산됨. 최소침습 부신절제술 최단기 달성 등 수술 접근법 다변화와 첨단 수술 영역 확장이 이어짐.",
+    "title": "첨단 로봇 수술 및 방사성 치료 도입",
+    "body": "중앙대광명병원이 펄스장 절제술 등 최신 기술로 부정맥 시술을 확대했고, 전북대병원이 전립선암 표적 방사성의약품 치료제 플루빅토를 도입함.",
     "links": [
      "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943411",
-     "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172357",
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943152",
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943117",
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942967"
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943117"
     ]
    },
    {
     "section": "병원",
-    "title": "특화 전문센터 개소 및 다학제 치료 구축",
-    "body": "국내 최초 PTSD 전문 통합치료센터 개소 등 특정 중증·복합 질환에 맞춤화된 다학제 통합 진료 체계 구축이 활발함. 심리·약물·뇌신경 조절 치료를 연계하는 등 원스톱 집중 진료 역량 확보에 주력함.",
+    "title": "특성화 치료센터 및 전문 인프라 구축",
+    "body": "이대목동병원이 국내 최초로 PTSD 전문 통합치료센터를 개소했고, 울산대병원은 지역 연계 전공의 수련 모델을 구축함.",
     "links": [
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943188",
      "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172144"
     ]
    }
   ],
   "implications": [
-   "제6기 상급종합병원 지정 결과 발표에 대비하고, 2028년 의료질평가 분리 개편에 맞춰 중증 진료 역량 확대 및 중증도 관련 임상 지표의 선제적 관리 착수",
-   "개정 의료법에 따른 EMR 단순 열람 접속기록 보관 시스템 점검을 완료하고, 내년 중반 발표될 성과 기반 의료AI 수가 체계 연계 기술 발굴 추진",
-   "공공정책급여 도입 및 지역가산 신설 입법예고에 대응하여 울산 권역 내 필수의료 유지에 따른 정책 수가 수혜 방안 마련",
-   "수도권·비수도권 전공의 5대 5 배분 기조 속에서 기 구축한 '다기관 협력수련 모델'의 안착 및 전공의 수련환경 개선 예산 연계 방안 검토"
+   "제6기 상급종합병원 지정 결과 및 개편된 의료질평가 지표에 발맞추어 중증 진료 중심의 운영 체계를 강화해야 함",
+   "내년 중반 구체화될 의료AI 시범·정식 수가 체계에 대비하여 원내 의료 AI 솔루션 도입 및 활용 방안을 검토해야 함",
+   "공공정책급여 도입과 필수진료체계 개편 기조에 맞춰 지역완결형 필수진료 및 수련 체계를 선제적으로 정비해야 함",
+   "EMR 단순 열람 시 접속기록 보관 의무화 등 강화된 규제에 대응하여 원내 전자의무기록 관리 시스템을 점검해야 함"
   ],
-  "count": 67,
+  "count": 66,
   "picks": 4,
-  "model": "gemini-flash-latest",
-  "generatedAt": "2026-12-20 00:05",
-  "sig": "3:p6w94z"
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-22 00:04",
+  "sig": "3:g17dy0"
  }
 }
