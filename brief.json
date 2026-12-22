@@ -1872,14 +1872,14 @@
   "sig": "3:k66m87"
  },
  "monthly": {
-  "date": "2026-12-22",
-  "from": "2026-11-23",
-  "headline": "정부는 상급종합병원 구조전환과 의료 AI 수가 도입을 추진하며 필수·지역의료 중심의 보건의료 체계 개편을 가속화하고 있음",
+  "date": "2026-12-23",
+  "from": "2026-11-24",
+  "headline": "보건의료체계는 중증·필수의료 중심의 수가 개편과 공공정책 보상 확대, 의료 AI 및 데이터 활용 제도화 방향으로 가고 있음.",
   "points": [
    {
     "section": "정책",
     "title": "상급종합병원 지정 및 의료질평가 개편",
-    "body": "보건복지부가 제6기 상급종합병원 지정을 추진하는 동시에, 2028년도 의료질평가 지표를 상급종합병원은 중증 진료, 종합병원은 지역 거점 역할에 집중하도록 전면 개편함.",
+    "body": "복지부가 제6기 상급종합병원 지정을 추진하고 있으며, 2028년부터는 상급종합병원과 종합병원의 기능을 각각 중증 진료와 지역 거점으로 분리하는 의료질평가 개편을 추진함.",
     "links": [
      "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172359",
      "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492780&tag=&nPage=1",
@@ -1888,70 +1888,76 @@
    },
    {
     "section": "정책",
-    "title": "의료 AI 보상 및 디지털헬스케어 제도화",
-    "body": "정부가 성과 기반의 의료 인공지능 시범 수가 및 정식 수가 구체화를 예고했으며, 보건의료정보 연구활용을 위한 디지털헬스케어법 제정이 추진됨.",
-    "links": [
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943162",
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943214"
-    ]
-   },
-   {
-    "section": "정책",
-    "title": "수가 체계 혁신 및 공공정책급여 도입",
-    "body": "심평원이 진료행위량 중심 수가를 탈피하여 검체 및 특수영상 수가를 인하하고, 필수진료체계 유지를 위한 공공정책급여와 성과 차등제를 도입함.",
+    "title": "수가 체계의 혁신과 필수·공공정책 보상",
+    "body": "심평원이 행위량 중심에서 탈피해 과보상된 검체·특수영상 수가를 인하고 필수·지역 의료 수가를 인상하고 있으며, 필수진료 유지를 위한 공공정책급여 도입을 추진함.",
     "links": [
      "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492688&tag=&nPage=1",
      "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044969",
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943062",
      "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942985"
     ]
    },
    {
     "section": "정책",
-    "title": "희귀·중증난치질환 보장성 강화",
-    "body": "희귀 및 중증난치질환자의 건강보험 본인부담률이 10%에서 7%로 인하되고 국산 첫 CAR-T 치료제 림카토주 등 희귀·난치질환 치료제에 건강보험이 적용됨.",
+    "title": "의료 AI 및 디지털헬스케어 제도화",
+    "body": "의료 AI 시범 수가와 정식 수가가 내년 중반 구체화될 예정이며, 의약품 허가심사 AI 보상 시스템 도입 및 디지털헬스케어법 제정이 추진됨.",
     "links": [
-     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492713&tag=&nPage=1",
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943148",
-     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492645&tag=&nPage=1"
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943162",
+     "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045112",
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943214",
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943232"
     ]
    },
    {
     "section": "정책",
-    "title": "EMR 접속기록 보관 및 EMR 규제",
-    "body": "개정 의료법 시행에 따라 전자의무기록 수정뿐만 아니라 단순 열람 시에도 접속기록 보관이 의무화됨.",
+    "title": "희귀·중증난치질환 보장성 강화",
+    "body": "희귀·중증난치질환자의 건강보험 본인부담률이 10%에서 7%로 인하되고, 신규 치료제 건강보험 적용 확대와 국가관리 희귀질환 지정을 확대함.",
     "links": [
-     "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172372"
+     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492713&tag=&nPage=1",
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943148",
+     "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044825",
+     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492645&tag=&nPage=1",
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942916",
+     "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044824"
+    ]
+   },
+   {
+    "section": "정책",
+    "title": "의료 인력 및 수련 환경 정비",
+    "body": "수도권과 비수도권 전공의 정원 배분 추진과 함께, 보건의료인 적정인력기준 마련 법안 및 간호사 교대제 시범사업 본사업 전환 검토가 진행됨.",
+    "links": [
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943084",
+     "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044818",
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942878"
     ]
    },
    {
     "section": "병원",
-    "title": "첨단 로봇 수술 및 방사성 치료 도입",
-    "body": "중앙대광명병원이 펄스장 절제술 등 최신 기술로 부정맥 시술을 확대했고, 전북대병원이 전립선암 표적 방사성의약품 치료제 플루빅토를 도입함.",
+    "title": "첨단 로봇수술 장비 도입 확산",
+    "body": "중앙대광명병원이 최신 기술을 도입해 부정맥 시술 성과를 냈고, 원주세브란스기독병원이 강원 지역 최초로 로봇 기관지내시경을 도입하는 등 첨단 장비 도입이 활발함.",
     "links": [
      "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943411",
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943117"
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942967"
     ]
    },
    {
     "section": "병원",
-    "title": "특성화 치료센터 및 전문 인프라 구축",
-    "body": "이대목동병원이 국내 최초로 PTSD 전문 통합치료센터를 개소했고, 울산대병원은 지역 연계 전공의 수련 모델을 구축함.",
+    "title": "특성화 전문 치료센터 개소",
+    "body": "이대목동병원이 국내 최초로 PTSD 전문 통합치료센터를 개소하는 등 환자 맞춤형 전문 인프라 구축이 이어짐.",
     "links": [
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943188",
      "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172144"
     ]
    }
   ],
   "implications": [
-   "제6기 상급종합병원 지정 결과 및 개편된 의료질평가 지표에 발맞추어 중증 진료 중심의 운영 체계를 강화해야 함",
-   "내년 중반 구체화될 의료AI 시범·정식 수가 체계에 대비하여 원내 의료 AI 솔루션 도입 및 활용 방안을 검토해야 함",
-   "공공정책급여 도입과 필수진료체계 개편 기조에 맞춰 지역완결형 필수진료 및 수련 체계를 선제적으로 정비해야 함",
-   "EMR 단순 열람 시 접속기록 보관 의무화 등 강화된 규제에 대응하여 원내 전자의무기록 관리 시스템을 점검해야 함"
+   "상급종합병원 구조전환 및 의료질평가 개편에 대응하여 중증 진료 중심의 진료 포트폴리오를 재편하고 역량을 집중해야 함.",
+   "의료 AI 시범·정식 수가 도입과 디지털헬스케어법 제정에 발맞추어 원내 AI 기반 의료서비스와 데이터 활용 인프라를 선제적으로 정비해야 함.",
+   "정부의 필수·공공정책급여 및 지역 수가 정책 변화를 모니터링하여 필수진료체계 유지와 관련된 재정적 보상 기회를 적극 활용해야 함."
   ],
-  "count": 66,
+  "count": 63,
   "picks": 4,
   "model": "gemini-flash-lite-latest",
-  "generatedAt": "2026-12-22 00:04",
-  "sig": "3:g17dy0"
+  "generatedAt": "2026-12-23 00:42",
+  "sig": "3:562drq"
  }
 }
