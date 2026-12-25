@@ -1872,14 +1872,14 @@
   "sig": "3:k66m87"
  },
  "monthly": {
-  "date": "2026-12-25",
-  "from": "2026-11-26",
-  "headline": "제6기 상급종합병원 지정 경쟁과 연계된 수가 개편 및 필수·지역의료 중심의 보건의료 정책 가속화",
+  "date": "2026-12-26",
+  "from": "2026-11-27",
+  "headline": "정부는 상급종합병원 구조전환 및 필수·공공정책수가 개편을 가속화하며 의료체계 혁신을 추진하고 있음",
   "points": [
    {
     "section": "정책",
-    "title": "상급종합병원 지정 및 의료질평가 개편",
-    "body": "보건복지부가 총 63개 병원이 신청한 제6기 상급종합병원 지정을 앞두고 있으며, 2028년도 의료질평가부터 상급종합병원과 종합병원의 기능을 각각 중증 진료와 지역 거점 역할로 전면 개편함.",
+    "title": "상급종합병원 지정 경쟁과 의료질평가 개편",
+    "body": "보건복지부는 제6기 상급종합병원 지정을 추진하고 있으며, 2028년도 의료질평가부터 상급종합병원과 종합병원의 평가 지표를 분리하여 각각 중증 진료와 지역 거점 역할에 집중하도록 개편함.",
     "links": [
      "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172359",
      "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492780&tag=&nPage=1",
@@ -1888,78 +1888,73 @@
    },
    {
     "section": "정책",
-    "title": "필수·지역의료 보상 및 공공정책급여 도입",
-    "body": "정부가 환자가 적은 지역에서도 필수진료체계를 유지할 수 있도록 성과 기반 진료비 차등 지급과 공공정책급여를 신설하고 지역 가산분 본인부담을 면제하는 제도를 추진함.",
+    "title": "공공정책수가 도입 및 필수진료체계 지원",
+    "body": "환자가 적은 지역에서도 필수진료체계를 유지할 수 있도록 성과 기반 진료비 차등 지급과 공공정책급여를 도입하고, 지역 가산분 본인부담을 면제하는 시행령 개정안을 입법예고함.",
     "links": [
      "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492688&tag=&nPage=1",
      "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044969",
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943062",
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942985"
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943062"
     ]
    },
    {
     "section": "정책",
-    "title": "의료 AI 수가 및 디지털헬스케어 제도화",
-    "body": "정부가 내년 중반 성과 기반 의료 인공지능 시범 및 정식 수가를 구체화할 예정이며, 디지털헬스케어법 제정안이 국회 소위를 통과하는 등 데이터 활용 제도가 정비됨.",
+    "title": "의료 AI 시범·정식 수가 및 디지털 헬스케어 제도화",
+    "body": "정부는 성과 기반의 새로운 의료 인공지능 보상 체계와 관련해 내년 중반 시범 수가 및 정식 수가를 마련할 예정이며, 디지털헬스케어법 제정안이 소위를 통과함.",
     "links": [
      "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943162",
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943214",
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943017"
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943214"
     ]
    },
    {
     "section": "정책",
-    "title": "건강보험 수가 및 질병군 포괄수가 전면 개정",
-    "body": "정부가 6년 만에 맹장 수술 등 7개 질병군 포괄수가를 전면 개정하여 환자 의료비 부담을 완화하고, 내년 1월부터 비대면진료 정규 수가 적용 및 30% 가산 폐지를 추진함.",
+    "title": "필수·중증 질환 보장성 강화 및 수가 정비",
+    "body": "B세포 림프종 CAR-T 치료제 등 희귀·난치질환 치료제에 건강보험이 적용되고 본인부담률이 인하되었으며, 7개 질병군 포괄수가가 6년 만에 전면 개정됨.",
     "links": [
+     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492713&tag=&nPage=1",
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943148",
      "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492696&tag=&nPage=1",
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943092",
-     "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044982",
      "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044980",
      "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172205"
     ]
    },
    {
     "section": "정책",
-    "title": "희귀난치·정신·취약계층 의료지원 및 법제화",
-    "body": "B세포 림프종 CAR-T 치료제 등 희귀난치질환 건강보험 적용이 확대되고, 급성기 정신응급 집중치료병상 확충과 발달장애인 별도 수가 마련 등이 추진됨.",
+    "title": "비대면진료 본수가 전환 및 전자의무기록 열람 기록 의무화",
+    "body": "내년 1월부터 비대면진료에 정규 건강보험 수가가 적용되고 일괄 가산이 폐지되며, 개정 의료법 시행으로 전자의무기록 단순 열람 시에도 접속기록 보관이 의무화됨.",
     "links": [
-     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492790&tag=&nPage=1",
-     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492742&tag=&nPage=1",
-     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492713&tag=&nPage=1",
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943148",
-     "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044901"
+     "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172372",
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943092",
+     "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044982"
     ]
    },
    {
     "section": "병원",
-    "title": "타지역 병원 첨단 장비 및 치료제 도입",
-    "body": "중앙대광명병원이 최신 펄스장 절제술 등 부정맥 시술 2000례를 달성하고, 전북대병원이 지역 최초로 표적 방사성의약품 치료제 플루빅토를 도입함.",
+    "title": "다기관 협력수련 및 지역 연계 모델 구축",
+    "body": "울산대병원이 지역 의료기관과 연계한 다기관 협력수련 시범사업 성과보고회를 개최하며 지역 연계 전공의 수련 모델을 구축함.",
+    "links": [
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943188"
+    ]
+   },
+   {
+    "section": "병원",
+    "title": "주요 병원 첨단 치료 도입 및 시술 성과",
+    "body": "중앙대광명병원이 펄스장 절제술 등 최신 기술을 도입해 부정맥 시술 누적 2000례를 달성하고, 전북대병원이 지역 최초로 전립선암 표적 방사성의약품 치료제 플루빅토를 도입함.",
     "links": [
      "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943411",
      "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943117"
     ]
-   },
-   {
-    "section": "병원",
-    "title": "울산대병원 수련 모델 구축 및 노사 현안",
-    "body": "울산대병원이 지역 의료기관과 연계한 다기관 협력수련 시범사업 성과보고회를 개최한 한편, 인력 운영 개편과 병동 축소를 둘러싼 노사 갈등에 전공의들이 가세함.",
-    "links": [
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943188",
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943064",
-     "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044934"
-    ]
    }
   ],
   "implications": [
-   "제6기 상급종합병원 지정 결과 및 중증 진료 중심의 2028년 의료질평가 개편에 발맞추어 중증 환자 진료 비중과 인프라를 선제적으로 재정비해야 함.",
-   "정부의 필수·지역의료 수가 인상 및 공공정책급여 도입 기조에 맞춰 원내 필수진료체계 운영 전략을 수립해야 함.",
-   "내년 중반 구체화될 의료 AI 시범 및 정식 수가 체계에 대비하여 원내 의료 인공지능 기술 도입 및 실증 방안을 검토해야 함."
+   "제6기 상급종합병원 지정 및 개편되는 의료질평가 체계에 대비하여 중증 진료 중심의 인프라와 운영 전략을 재정비해야 함.",
+   "정부의 의료 AI 시범·정식 수가 도입 일정에 맞춰 원내 AI 기반 의료서비스의 도입 타당성과 수가 청구 전략을 검토해야 함.",
+   "전자의무기록 단순 열람 시 접속기록 보관 의무화 등 강화된 의료법 규정에 맞춰 원내 전산 및 보안 기록 시스템을 점검해야 함.",
+   "다기관 협력수련 시범사업 성과를 바탕으로 지역 연계 전공의 수련 모델을 안정적으로 정착시키고 수련 환경을 개선해야 함."
   ],
-  "count": 52,
+  "count": 48,
   "picks": 4,
   "model": "gemini-flash-lite-latest",
-  "generatedAt": "2026-12-25 00:04",
-  "sig": "3:ixo5o6"
+  "generatedAt": "2026-12-26 00:03",
+  "sig": "3:1pj0utc"
  }
 }
