@@ -1872,41 +1872,49 @@
   "sig": "3:k66m87"
  },
  "monthly": {
-  "date": "2026-12-28",
-  "from": "2026-11-29",
-  "headline": "정부는 상급종합병원 구조전환과 의료AI·수가 개편을 중심으로 보건의료 체계를 전면 개편 중임.",
+  "date": "2026-12-29",
+  "from": "2026-11-30",
+  "headline": "상급종합병원 구조전환과 의료질평가 개편을 축으로 국가 보건의료 체계의 대수술이 가속화됨.",
   "points": [
    {
     "section": "정책",
-    "title": "제6기 상급종합병원 지정 경쟁",
-    "body": "보건복지부가 12월 말 제6기 상급종합병원 지정을 발표할 예정인 가운데 총 63개 병원이 신청하여 지정 경쟁이 치열함.",
+    "title": "제6기 상급종합병원 지정 경쟁 심화",
+    "body": "보건복지부가 12월 말 제6기 상급종합병원 지정을 발표할 예정인 가운데 총 63개 병원이 신청하여 경쟁이 치열함.",
     "links": [
      "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172359"
     ]
    },
    {
     "section": "정책",
-    "title": "전자의무기록 열람 접속기록 의무화",
-    "body": "12월 10일부터 개정 의료법이 시행되어 전자의무기록 수정뿐 아니라 단순 열람 시에도 접속기록 보관이 의무화됨.",
+    "title": "의료질평가 체계 전면 개편 추진",
+    "body": "복지부가 2028년도부터 상급종합병원과 종합병원의 평가 지표를 분리하여 각각 중증 진료와 지역 거점 역할에 집중하도록 개편함.",
+    "links": [
+     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492780&tag=&nPage=1",
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943273"
+    ]
+   },
+   {
+    "section": "정책",
+    "title": "전자의무기록 열람 기록 보관 의무화",
+    "body": "개정 의료법 시행에 따라 전자의무기록 수정뿐만 아니라 단순 열람 시에도 접속기록 보관이 의무화됨.",
     "links": [
      "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172372"
     ]
    },
    {
     "section": "정책",
-    "title": "의료AI 시범 및 정식 수가 구체화",
-    "body": "정부가 추진 중인 성과 기반의 새로운 의료 인공지능 보상 체계와 관련해 시범 수가 및 정식 수가가 내년 중반쯤 나올 예정임.",
+    "title": "의료 AI 시범 수가 및 정식 수가 구체화",
+    "body": "정부가 추진 중인 성과 기반의 새로운 의료 인공지능 보상 체계와 관련해 내년 중반 시범 및 정식 수가가 나올 예정임.",
     "links": [
      "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943162"
     ]
    },
    {
     "section": "정책",
-    "title": "의료질평가 체계 전면 개편",
-    "body": "복지부가 2028년도 의료질평가부터 상급종합병원과 종합병원의 평가 지표를 분리하여 각각 중증 진료와 지역 거점 역할에 집중하도록 개편함.",
+    "title": "필수의료 전공의 수련수당 삭감 논란",
+    "body": "복지부가 예산 부족을 이유로 12월 필수의료 분야 전공의와 전임의 수련수당을 월 100만원에서 60만원으로 삭감함.",
     "links": [
-     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492780&tag=&nPage=1",
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943273"
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943235"
     ]
    },
    {
@@ -1919,23 +1927,22 @@
    },
    {
     "section": "병원",
-    "title": "첨단 로봇수술 및 표적치료 도입",
-    "body": "중앙대광명병원이 최신 기술을 도입하여 부정맥 시술 누적 2000례를 달성했고, 전북대병원이 지역 최초로 전립선암 표적 방사성의약품 치료제를 도입함.",
+    "title": "첨단 로봇수술 및 시술 역량 확대",
+    "body": "중앙대광명병원이 최신 부정맥 시술 기술을 도입해 누적 시술 2000례를 달성하는 등 첨단 장비 활용이 확대됨.",
     "links": [
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943411",
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943117"
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943411"
     ]
    }
   ],
   "implications": [
-   "제6기 상급종합병원 지정 및 의료질평가 개편 방향에 맞춰 중증 진료 중심의 운영 체계를 강화해야 함.",
-   "의료AI 시범·정식 수가 도입 일정에 대비하여 원내 의료AI 솔루션 활용 및 보상 체계 연계를 검토해야 함.",
-   "개정 의료법 시행에 따라 전자의무기록 단순 열람 시 접속기록 보관 관리 체계를 점검해야 함."
+   "제6기 상급종합병원 지정 및 2028년 의료질평가 개편에 대비하여 중증 진료 중심의 운영 체계를 고도화함.",
+   "개정 의료법 시행에 따른 전자의무기록 단순 열람 접속기록 보관 의무화에 대응하여 원내 시스템을 점검함.",
+   "정부의 의료 AI 수가 구체화 일정에 맞춰 향후 원내 인공지능 기반 의료서비스 도입 및 보상 체계 전략을 수립함."
   ],
-  "count": 32,
+  "count": 31,
   "picks": 4,
   "model": "gemini-flash-lite-latest",
-  "generatedAt": "2026-12-28 00:13",
-  "sig": "3:v0kpdt"
+  "generatedAt": "2026-12-29 00:04",
+  "sig": "3:1uqouw8"
  }
 }
