@@ -1872,14 +1872,14 @@
   "sig": "3:k66m87"
  },
  "monthly": {
-  "date": "2026-12-31",
-  "from": "2026-12-02",
-  "headline": "보건복지부의 상급종합병원 구조전환 및 의료질평가 개편을 중심으로 의료전달체계 혁신과 필수·공공의료 투자가 본격화됨",
+  "date": "2027-01-01",
+  "from": "2026-12-03",
+  "headline": "정부는 상급종합병원 중증 기능 강화와 공공·필수의료 인프라 확충에 집중하며 의료기관 질 관리와 정보보안 규제를 동시에 강화하는 추세임.",
   "points": [
    {
     "section": "정책",
-    "title": "상급종합병원 구조전환 및 의료질평가 체계 개편",
-    "body": "제6기 상급종합병원 지정 경쟁이 치열한 가운데 2028년 의료질평가가 전면 개편되어 상급종합병원은 중증 진료에 집중하도록 체계가 정비됨.",
+    "title": "상급종병 지정 경쟁 및 중증 중심 개편",
+    "body": "보건복지부가 3년간 400~500억 원 규모 지원이 연계된 제6기 상급종합병원 지정을 앞두고 총 63개 병원의 신청을 접수함. 아울러 2028년도 의료질평가부터 상급종합병원 평가 지표를 분리하여 중증 진료 기능을 집중적으로 유도할 방침임.",
     "links": [
      "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172359",
      "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492780&tag=&nPage=1",
@@ -1888,74 +1888,68 @@
    },
    {
     "section": "정책",
-    "title": "필수의료·응급 및 전공의 지원 예산 반영",
-    "body": "보건복지부 예산이 153조원으로 확정되며 전공의 수련환경 개선 예산 등이 반영되었고, 정신응급 집중치료병상 확충과 수사 가이드라인 마련이 추진됨.",
+    "title": "전자의무기록 단순 열람 접속기록 보관 의무화",
+    "body": "개정 의료법 시행에 따라 전자의무기록(EMR)의 수정 및 변경 내역뿐 아니라 단순 열람 시에도 접속기록 보관이 법적으로 의무화됨. 의료기관 내 EMR 시스템 전반의 로그 관리 체계 및 개인정보 보안 환경 점검이 요구됨.",
     "links": [
-     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492790&tag=&nPage=1",
-     "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045124",
-     "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045111",
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943268",
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943235"
+     "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172372"
     ]
    },
    {
     "section": "정책",
-    "title": "공공보건의료 및 취약계층 지원 사업 확대",
-    "body": "제3차 공공보건의료 기본계획 수립과 성인 암생존자통합지지사업 공고 등을 통해 공공보건의료체계 구축과 예방접종 및 돌봄 사업이 확대됨.",
+    "title": "정신응급·중환자 등 필수의료 인프라 집중 확충",
+    "body": "복지부가 급성기 정신질환 집중치료병상을 1,115병상으로 확대하고 입원료 수가 보상을 강화함. 또한 제3차 공공보건의료 기본계획 수립과 함께 2027년부터 전국 단위 중환자실 진료정보시스템 구축 및 전원체계 마련을 추진 중임.",
+    "links": [
+     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492790&tag=&nPage=1",
+     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492800&tag=&nPage=1",
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943171"
+    ]
+   },
+   {
+    "section": "정책",
+    "title": "보건 예산 확대 및 검체검사 위수탁 관리 강화",
+    "body": "2027년도 복지부 예산이 153조 3,397억 원으로 확정되어 보건 분야 예산과 전공의 수련환경 개선 지원이 증액됨. 반면 심평원은 내년 시행되는 검체검사 위·수탁 제도 개편 대상을 급여 외 건강검진 및 비급여 검사까지 확대 관리할 방침임.",
+    "links": [
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943307",
+     "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045124",
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943268"
+    ]
+   },
+   {
+    "section": "정책",
+    "title": "국가예방접종 지원 확대 및 암생존자 지업 공모",
+    "body": "질병관리청 예산 확정으로 2027년부터 HPV 9가 백신 전환 및 지원 대상이 확대됨. 복지부는 성인 암생존자통합지지사업 신규 수행기관 공모를 진행하는 등 만성·예방 질환 국고 지원사업을 지속 추진함.",
     "links": [
      "https://www.mohw.go.kr/board.es?mid=a10501010100&bid=0003&act=view&list_no=1492807&tag=&nPage=1",
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=942873",
-     "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492800&tag=&nPage=1",
      "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045141",
      "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172315"
     ]
    },
    {
-    "section": "정책",
-    "title": "디지털헬스케어 및 심사·관리 제도 강화",
-    "body": "디지털헬스케어법이 소위를 통과하고 EMR 단순 열람 시 접속기록 보관이 의무화되었으며, 심평원의 검체 위·수탁 관리 범위가 비급여까지 확대됨.",
+    "section": "병원",
+    "title": "고난도 부정맥 최신 시술 선점 및 실적 확대",
+    "body": "중앙대광명병원 부정맥센터가 방사선 제로 펄스장 절제술 등 최신 기술을 도입해 개소 2년 만에 누적 시술 2,000례를 달성함. 심장 부정맥 치료 영역에서 신기술 기반 시술 건수 확대 추세임.",
     "links": [
-     "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172372",
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943307",
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943214"
-    ]
-   },
-   {
-    "section": "정책",
-    "title": "국가 중환자실 정보 통합 및 전원체계 추진",
-    "body": "복지부가 전국 단위 중환자실 진료정보시스템 구축을 추진하며 환자 전원체계 개선을 도모함.",
-    "links": [
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943171"
+     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943411"
     ]
    },
    {
     "section": "병원",
-    "title": "최소침습 및 첨단 부정맥 시술 성과",
-    "body": "중앙대광명병원이 최신 기술을 도입해 부정맥 시술 누적 2000례를 달성하고, 서울아산병원이 후복막 부신절제술 2000례를 달성함.",
+    "title": "최소침습 내분비수술 역량 및 실적 강화",
+    "body": "서울아산병원 내분비외과가 복강 대신 등을 통하는 후복막 부신절제술을 통해 아시아 최단기간 2,000례를 기록함. 중증 외과 질환 환자의 회복 부담을 낮추는 최소침습 수술 역량 입증 사례임.",
     "links": [
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943411",
      "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172357"
-    ]
-   },
-   {
-    "section": "병원",
-    "title": "의약품 허가 및 심사 분야 AI 도입",
-    "body": "식품의약품안전처의 AI 심사보조시스템 심비 정식 운영 등 의료 및 행정 분야의 디지털 전환이 가속화됨.",
-    "links": [
-     "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045112",
-     "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943232"
     ]
    }
   ],
   "implications": [
-   "제6기 상급종합병원 지정 및 2028년 의료질평가 개편에 대응하여 중증 진료 중심의 운영 체계를 고도화함.",
-   "EMR 접속기록 보관 의무화 및 검체·비급여 관리 강화 정책에 발맞추어 원내 정보보호 및 규정 준수 프로세스를 점검함.",
-   "정부의 전국 단위 중환자실 진료정보시스템 구축 및 전원체계 정책에 연계하여 원내 중환자 진료 인프라를 정비함."
+   "개정 의료법 시행에 발맞추어 원내 EMR 시스템의 단순 열람 로그 기록 및 보관 체계를 점검하고 데이터 감사 체계 보완 검토",
+   "2028년도 의료질평가 지표 분리 및 제6기 상급종합병원 평가 기조에 대응하여 중증 진료 실적 및 중환자 진료 전달체계 고도화 추진",
+   "검체검사 위·수탁 제도 개편의 비급여·검진 확대 방침 및 정부 보건의료 예산 세부 사업(암생존자통합지지 등)에 대한 진료 지원 프로세스 재정비"
   ],
-  "count": 22,
+  "count": 18,
   "picks": 2,
-  "model": "gemini-flash-lite-latest",
-  "generatedAt": "2026-12-31 00:32",
-  "sig": "3:yfz880"
+  "model": "gemini-flash-latest",
+  "generatedAt": "2027-01-01 00:05",
+  "sig": "3:zq86v6"
  }
 }
